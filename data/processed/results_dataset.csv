@@ -401,6 +401,33 @@ NLM-SZ,Kisii University,Bay Club,Home,0,2,0,0,1,0,0,1
 NLM-SZ,Kisii University,Kabianga University,Home,2,0,1,0,0,3,1,0
 NLM-SZ,Oyugis Hockey Club,Kisii University,Home,0,0,0,1,0,1,1,1
 NLM-SZ,Oyugis Hockey Club,Rongo University,Home,2,0,1,0,0,3,1,0
+PLW,Amira Sailors Hockey Club,Kisumu Queens,Home,0,1,0,0,1,0,0,1
+PLW,JKUAT Ladies,Amira Sailors Hockey Club,Home,0,2,0,0,1,0,0,1
+PLW,JKUAT Ladies,Blazers Hockey Club,Home,0,5,0,0,1,0,0,1
+PLW,Kenyatta University Ladies,UON Ladies,Home,1,1,0,1,0,1,0,0
+PLW,Strathmore University Ladies,Lakers Hockey Club,Home,0,2,0,0,1,0,0,1
+PLW,USIU – A Ladies,Kisumu Queens,Home,1,0,1,0,0,3,1,0
+PLW,USIU – A Ladies,Lakers Hockey Club,Home,2,1,1,0,0,3,0,0
+PLM,USIU – A,Butali Warriors,Home,1,2,0,0,1,0,0,0
+SLM,Impala,Strathmore University,Home,1,1,0,1,0,1,0,0
+SLM,KCA University,Wazalendo Masters,Home,3,2,1,0,0,3,0,0
+SLM,Kenyatta University Men,Impala,Home,1,3,0,0,1,0,0,0
+SLM,Parkroad Tigers,Parkroad Badgers,Home,1,3,0,0,1,0,0,0
+SLM,Wazalendo Masters,Kenyatta University Men,Home,2,0,1,0,0,3,1,0
+SLW,Daystar University Ladies,Kisii Uni Ladies,Home,2,0,1,0,0,3,1,0
+SLW,Wazalendo Pearls,Kisii Uni Ladies,Home,6,0,1,0,0,3,1,0
+NLM-EZ,Daystar University Men,Mombasa West,Home,1,0,1,0,0,3,1,0
+NLM-EZ,Gorillas,UoN Cubs,Home,1,2,0,0,1,0,0,0
+NLM-EZ,Parklands Sports Club – Legacy,Mombasa Sports Club,Home,0,2,0,0,1,0,0,1
+NLM-EZ,Snippers Hockey Club (Makueni),UoN Cubs,Home,1,5,0,0,1,0,0,0
+NLM-EZ,TUK Men,Mombasa Sports Club,Home,1,4,0,0,1,0,0,0
+NLM-EZ,TUK Men,Mombasa West,Home,0,2,0,0,1,0,0,1
+NLM-EZ,Ulinzi Patriots,Snippers Hockey Club (Makueni),Home,3,0,1,0,0,3,1,0
+NLM-CZ,Chuka University,GHF Rift Pirates Men,Home,2,3,0,0,1,0,0,0
+NLM-CZ,Chuka University,Thika Rovers,Home,5,0,1,0,0,3,1,0
+NLM-CZ,Maasai Mara Hockey Team,Egerton Uni Sharks,Home,0,0,0,1,0,1,1,1
+NLM-CZ,Multimedia University,JKUAT,Home,0,5,0,0,1,0,0,1
+NLM-SZ,Kisii University,Oyugis Hockey Club,Home,2,1,1,0,0,3,0,0
 PLW,Blazers Hockey Club,Amira Sailors Hockey Club,Away,3,0,1,0,0,3,1,0
 PLW,JKUAT Ladies,Amira Sailors Hockey Club,Away,0,4,0,0,1,0,0,1
 PLW,Kenyatta University Ladies,Amira Sailors Hockey Club,Away,1,1,0,1,0,1,0,0
@@ -803,3 +830,30 @@ NLM-SZ,Bay Club,Kisii University,Away,2,0,1,0,0,3,1,0
 NLM-SZ,Kabianga University,Kisii University,Away,0,2,0,0,1,0,0,1
 NLM-SZ,Kisii University,Oyugis Hockey Club,Away,0,0,0,1,0,1,1,1
 NLM-SZ,Rongo University,Oyugis Hockey Club,Away,0,2,0,0,1,0,0,1
+PLW,Kisumu Queens,Amira Sailors Hockey Club,Away,1,0,1,0,0,3,1,0
+PLW,Amira Sailors Hockey Club,JKUAT Ladies,Away,2,0,1,0,0,3,1,0
+PLW,Blazers Hockey Club,JKUAT Ladies,Away,5,0,1,0,0,3,1,0
+PLW,UON Ladies,Kenyatta University Ladies,Away,1,1,0,1,0,1,0,0
+PLW,Lakers Hockey Club,Strathmore University Ladies,Away,2,0,1,0,0,3,1,0
+PLW,Kisumu Queens,USIU – A Ladies,Away,0,1,0,0,1,0,0,1
+PLW,Lakers Hockey Club,USIU – A Ladies,Away,1,2,0,0,1,0,0,0
+PLM,Butali Warriors,USIU – A,Away,2,1,1,0,0,3,0,0
+SLM,Strathmore University,Impala,Away,1,1,0,1,0,1,0,0
+SLM,Wazalendo Masters,KCA University,Away,2,3,0,0,1,0,0,0
+SLM,Impala,Kenyatta University Men,Away,3,1,1,0,0,3,0,0
+SLM,Parkroad Badgers,Parkroad Tigers,Away,3,1,1,0,0,3,0,0
+SLM,Kenyatta University Men,Wazalendo Masters,Away,0,2,0,0,1,0,0,1
+SLW,Kisii Uni Ladies,Daystar University Ladies,Away,0,2,0,0,1,0,0,1
+SLW,Kisii Uni Ladies,Wazalendo Pearls,Away,0,6,0,0,1,0,0,1
+NLM-EZ,Mombasa West,Daystar University Men,Away,0,1,0,0,1,0,0,1
+NLM-EZ,UoN Cubs,Gorillas,Away,2,1,1,0,0,3,0,0
+NLM-EZ,Mombasa Sports Club,Parklands Sports Club – Legacy,Away,2,0,1,0,0,3,1,0
+NLM-EZ,UoN Cubs,Snippers Hockey Club (Makueni),Away,5,1,1,0,0,3,0,0
+NLM-EZ,Mombasa Sports Club,TUK Men,Away,4,1,1,0,0,3,0,0
+NLM-EZ,Mombasa West,TUK Men,Away,2,0,1,0,0,3,1,0
+NLM-EZ,Snippers Hockey Club (Makueni),Ulinzi Patriots,Away,0,3,0,0,1,0,0,1
+NLM-CZ,GHF Rift Pirates Men,Chuka University,Away,3,2,1,0,0,3,0,0
+NLM-CZ,Thika Rovers,Chuka University,Away,0,5,0,0,1,0,0,1
+NLM-CZ,Egerton Uni Sharks,Maasai Mara Hockey Team,Away,0,0,0,1,0,1,1,1
+NLM-CZ,JKUAT,Multimedia University,Away,5,0,1,0,0,3,1,0
+NLM-SZ,Oyugis Hockey Club,Kisii University,Away,1,2,0,0,1,0,0,0

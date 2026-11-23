@@ -1,27 +1,27 @@
 Competition,Team,Goals,Played,GoalsPerMatch,GoalStd,Consistency
-NLM-CZ,Chuka University,20.0,8,2.5,1.5811388300841898,Inconsistent
-NLM-CZ,Egerton Uni Sharks,9.0,10,0.9,1.445683229480096,Inconsistent
-NLM-CZ,GHF Rift Pirates Men,24.0,11,2.18,1.1134044285378082,Moderately Consistent
-NLM-CZ,JKUAT,16.0,11,1.45,1.5587661999529314,Inconsistent
-NLM-CZ,Maasai Mara Hockey Team,15.0,8,1.88,1.6909686573085854,Inconsistent
-NLM-CZ,Multimedia University,3.0,10,0.3,0.45825756949558394,Highly Consistent
-NLM-CZ,Thika Rovers,9.0,8,1.12,0.9270248108869579,Moderately Consistent
+NLM-CZ,Chuka University,27.0,10,2.7,1.6155494421403513,Inconsistent
+NLM-CZ,Egerton Uni Sharks,9.0,11,0.82,1.4024771473219555,Inconsistent
+NLM-CZ,GHF Rift Pirates Men,27.0,12,2.25,1.0897247358851685,Moderately Consistent
+NLM-CZ,JKUAT,21.0,12,1.75,1.7853571071357126,Inconsistent
+NLM-CZ,Maasai Mara Hockey Team,15.0,9,1.67,1.6996731711975948,Inconsistent
+NLM-CZ,Multimedia University,3.0,11,0.27,0.4453617714151233,Highly Consistent
+NLM-CZ,Thika Rovers,9.0,9,1.0,0.9428090415820634,Moderately Consistent
 NLM-EZ,Black Tigers,19.0,12,1.58,1.0374916331657278,Moderately Consistent
-NLM-EZ,Daystar University Men,7.0,10,0.7,0.7810249675906655,Moderately Consistent
-NLM-EZ,Gorillas,14.0,11,1.27,0.7496555682941201,Moderately Consistent
-NLM-EZ,Mombasa Sports Club,19.0,11,1.73,1.0523488093445659,Moderately Consistent
-NLM-EZ,Mombasa West,15.0,9,1.67,1.0540925533894598,Moderately Consistent
-NLM-EZ,Parklands Sports Club – Legacy,18.0,11,1.64,0.642824346533225,Moderately Consistent
-NLM-EZ,Snippers Hockey Club (Makueni),9.0,12,0.75,0.7216878364870323,Moderately Consistent
-NLM-EZ,TUK Men,6.0,5,1.2,0.9797958971132712,Moderately Consistent
-NLM-EZ,Ulinzi Patriots,26.0,11,2.36,1.6663911618021237,Inconsistent
-NLM-EZ,UoN Cubs,15.0,12,1.25,1.1636866703140785,Moderately Consistent
+NLM-EZ,Daystar University Men,8.0,11,0.73,0.7496555682941201,Moderately Consistent
+NLM-EZ,Gorillas,15.0,12,1.25,0.7216878364870323,Moderately Consistent
+NLM-EZ,Mombasa Sports Club,25.0,13,1.92,1.1409536133993328,Moderately Consistent
+NLM-EZ,Mombasa West,17.0,11,1.55,1.0756508696544758,Moderately Consistent
+NLM-EZ,Parklands Sports Club – Legacy,18.0,12,1.5,0.7637626158259734,Moderately Consistent
+NLM-EZ,Snippers Hockey Club (Makueni),10.0,14,0.71,0.6998542122237652,Moderately Consistent
+NLM-EZ,TUK Men,7.0,7,1.0,0.9258200997725514,Moderately Consistent
+NLM-EZ,Ulinzi Patriots,29.0,12,2.42,1.6051133570215186,Inconsistent
+NLM-EZ,UoN Cubs,22.0,14,1.57,1.4498416521560316,Inconsistent
 NLM-SZ,Bay Club,37.0,13,2.85,1.790837957972741,Inconsistent
 NLM-SZ,Gorillas Hockey CLub – Migori,9.0,12,0.75,0.924211375534118,Moderately Consistent
 NLM-SZ,Kabianga University,19.0,13,1.46,1.8235799370968766,Inconsistent
 NLM-SZ,Kisii Falcons,54.0,14,3.86,2.799416848895061,Inconsistent
-NLM-SZ,Kisii University,26.0,11,2.36,2.7393671224217027,Inconsistent
-NLM-SZ,Oyugis Hockey Club,11.0,11,1.0,1.2060453783110545,Inconsistent
+NLM-SZ,Kisii University,28.0,12,2.33,2.6246692913372702,Inconsistent
+NLM-SZ,Oyugis Hockey Club,12.0,12,1.0,1.1547005383792515,Moderately Consistent
 NLM-SZ,Rongo University,10.0,12,0.83,1.404358295529393,Inconsistent
 NLM-WZ,Fire Flickers,17.0,12,1.42,1.3819269959814167,Inconsistent
 NLM-WZ,GHF Blue Pirates II,15.0,12,1.25,1.0897247358851685,Moderately Consistent
@@ -30,45 +30,45 @@ NLM-WZ,Kitale Hockey Club,23.0,12,1.92,1.7539637649874324,Inconsistent
 NLM-WZ,Lakers Hockey Club Men,15.0,11,1.36,1.2984415324623364,Inconsistent
 NLM-WZ,Nandi Hawks,6.0,12,0.5,0.6454972243679028,Moderately Consistent
 NLM-WZ,Western Jaguars Dev,14.0,12,1.17,0.8975274678557508,Moderately Consistent
-PLM,Butali Warriors,39.0,15,2.6,1.451436070471816,Inconsistent
+PLM,Butali Warriors,41.0,16,2.56,1.4128318194321643,Inconsistent
 PLM,Daikyo Heroes,27.0,16,1.69,1.3095204274848102,Inconsistent
 PLM,Greensharks,11.0,17,0.65,0.7624400821656306,Moderately Consistent
 PLM,Kenya Police,25.0,17,1.47,1.3336216527946627,Inconsistent
 PLM,Kisumu Youngsters,22.0,17,1.29,1.2254509797646858,Inconsistent
 PLM,Parklands Sports Club,24.0,17,1.41,0.6910200073218078,Moderately Consistent
 PLM,Sikh Union Nairobi,42.0,17,2.47,1.7529016971472164,Inconsistent
-PLM,USIU – A,18.0,13,1.38,1.3323467750529825,Inconsistent
+PLM,USIU – A,19.0,14,1.36,1.287696884094282,Inconsistent
 PLM,Wazalendo,34.0,17,2.0,1.5339299776947408,Inconsistent
 PLM,Western Jaguars,37.0,16,2.31,1.4017288432503627,Inconsistent
-PLW,Amira Sailors Hockey Club,14.0,14,1.0,1.1952286093343936,Moderately Consistent
-PLW,Blazers Hockey Club,38.0,14,2.71,2.1189138534559038,Inconsistent
-PLW,JKUAT Ladies,6.0,13,0.46,0.7457969011409736,Moderately Consistent
-PLW,Kenyatta University Ladies,13.0,15,0.87,0.8055363982396381,Moderately Consistent
-PLW,Kisumu Queens,18.0,16,1.12,1.4947825928876748,Inconsistent
-PLW,Lakers Hockey Club,23.0,14,1.64,1.5859716650838942,Inconsistent
+PLW,Amira Sailors Hockey Club,16.0,16,1.0,1.1726039399558574,Moderately Consistent
+PLW,Blazers Hockey Club,43.0,15,2.87,2.124983660067897,Inconsistent
+PLW,JKUAT Ladies,6.0,15,0.4,0.7118052168020875,Moderately Consistent
+PLW,Kenyatta University Ladies,14.0,16,0.88,0.7806247497997998,Moderately Consistent
+PLW,Kisumu Queens,19.0,18,1.06,1.4326441064697364,Inconsistent
+PLW,Lakers Hockey Club,26.0,16,1.62,1.4947825928876748,Inconsistent
 PLW,Sliders Hockey Club,12.0,18,0.67,1.2909944487358056,Inconsistent
-PLW,Strathmore University Ladies,27.0,15,1.8,1.9043809142780934,Inconsistent
-PLW,UON Ladies,19.0,15,1.27,1.5260697523012796,Inconsistent
-PLW,USIU – A Ladies,19.0,14,1.36,1.874914964058098,Inconsistent
+PLW,Strathmore University Ladies,27.0,16,1.69,1.8946882989030147,Inconsistent
+PLW,UON Ladies,20.0,16,1.25,1.479019945774904,Inconsistent
+PLW,USIU – A Ladies,22.0,16,1.38,1.7633419974582356,Inconsistent
 SLM,GHF Blue Pirates,7.0,6,1.17,0.6871842709362768,Moderately Consistent
-SLM,Impala,18.0,9,2.0,1.1547005383792515,Moderately Consistent
-SLM,KCA University,28.0,9,3.11,1.852592444503674,Inconsistent
-SLM,Kenyatta University Men,6.0,4,1.5,1.118033988749895,Moderately Consistent
+SLM,Impala,22.0,11,2.0,1.1281521496355325,Moderately Consistent
+SLM,KCA University,31.0,10,3.1,1.7578395831246945,Inconsistent
+SLM,Kenyatta University Men,7.0,6,1.17,1.0671873729054748,Moderately Consistent
 SLM,Mvita XI,14.0,7,2.0,1.0690449676496976,Moderately Consistent
 SLM,Nakuru Hockey Club,10.0,8,1.25,0.82915619758885,Moderately Consistent
-SLM,Parkroad Badgers,19.0,10,1.9,1.2206555615733703,Inconsistent
-SLM,Parkroad Tigers,10.0,7,1.43,0.9035079029052513,Moderately Consistent
-SLM,Strathmore University,21.0,9,2.33,1.4142135623730951,Inconsistent
+SLM,Parkroad Badgers,22.0,11,2.0,1.2060453783110545,Inconsistent
+SLM,Parkroad Tigers,11.0,8,1.38,0.8569568250501305,Moderately Consistent
+SLM,Strathmore University,22.0,10,2.2,1.4000000000000001,Inconsistent
 SLM,UOE Men,2.0,2,1.0,1.0,Moderately Consistent
 SLM,UON Men,7.0,6,1.17,0.8975274678557507,Moderately Consistent
-SLM,Wazalendo Masters,9.0,9,1.0,1.247219128924647,Inconsistent
+SLM,Wazalendo Masters,13.0,11,1.18,1.192261549873091,Moderately Consistent
 SLW,Black Tigresses,0.0,1,0.0,0.0,Highly Consistent
-SLW,Daystar University Ladies,6.0,9,0.67,1.0540925533894598,Moderately Consistent
+SLW,Daystar University Ladies,8.0,10,0.8,1.0770329614269007,Moderately Consistent
 SLW,GHF Rift Pirates Ladies,11.0,7,1.57,0.9035079029052513,Moderately Consistent
 SLW,Gorillas Hockey Club – Ladies,3.0,5,0.6,0.48989794855663565,Highly Consistent
-SLW,Kisii Uni Ladies,1.0,4,0.25,0.4330127018922193,Highly Consistent
+SLW,Kisii Uni Ladies,1.0,6,0.17,0.372677996249965,Highly Consistent
 SLW,Lakers Hockey Club – B,19.0,9,2.11,1.7284832429004495,Inconsistent
 SLW,Mombasa Sports Club Ladies,9.0,8,1.12,1.165922381636102,Moderately Consistent
 SLW,Swans Hockey Club,7.0,8,0.88,1.0532687216470449,Moderately Consistent
 SLW,Twinkle Hockey Club,36.0,11,3.27,2.2193737483152187,Inconsistent
-SLW,Wazalendo Pearls,16.0,8,2.0,1.4142135623730951,Inconsistent
+SLW,Wazalendo Pearls,22.0,9,2.44,1.8324913891634047,Inconsistent

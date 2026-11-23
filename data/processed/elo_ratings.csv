@@ -1,26 +1,26 @@
 Competition,Team,Elo,EloRank,StrengthOfSchedule
-NLM-CZ,GHF Rift Pirates Men,1563.6,1,1484.4
-NLM-CZ,Chuka University,1544.3,2,1485.2
-NLM-CZ,JKUAT,1514.0,3,1505.5
-NLM-CZ,Maasai Mara Hockey Team,1511.1,4,1502.2
-NLM-CZ,Egerton Uni Sharks,1494.4,5,1495.6
-NLM-CZ,Thika Rovers,1460.9,6,1512.5
-NLM-CZ,Multimedia University,1411.8,7,1520.2
-NLM-EZ,Ulinzi Patriots,1558.8,1,1494.3
-NLM-EZ,Mombasa Sports Club,1545.7,2,1491.6
-NLM-EZ,Mombasa West,1524.8,3,1504.9
-NLM-EZ,Gorillas,1519.8,4,1494.1
-NLM-EZ,Black Tigers,1515.6,5,1491.7
-NLM-EZ,Parklands Sports Club – Legacy,1510.5,6,1507.3
-NLM-EZ,UoN Cubs,1493.5,7,1500.1
-NLM-EZ,TUK Men,1476.9,8,1492.2
-NLM-EZ,Daystar University Men,1442.1,9,1513.3
-NLM-EZ,Snippers Hockey Club (Makueni),1412.3,10,1514.1
-NLM-SZ,Bay Club,1623.9,1,1489.7
+NLM-CZ,GHF Rift Pirates Men,1572.5,1,1487.9
+NLM-CZ,Chuka University,1549.1,2,1489.6
+NLM-CZ,JKUAT,1530.9,3,1494.9
+NLM-CZ,Maasai Mara Hockey Team,1509.3,4,1504.2
+NLM-CZ,Egerton Uni Sharks,1496.2,5,1496.2
+NLM-CZ,Thika Rovers,1447.2,6,1521.3
+NLM-CZ,Multimedia University,1394.9,7,1523.9
+NLM-EZ,Mombasa Sports Club,1573.0,1,1489.2
+NLM-EZ,Ulinzi Patriots,1566.8,2,1486.0
+NLM-EZ,Mombasa West,1528.0,3,1499.7
+NLM-EZ,UoN Cubs,1518.3,4,1493.5
+NLM-EZ,Black Tigers,1515.6,5,1490.8
+NLM-EZ,Gorillas,1510.3,6,1491.3
+NLM-EZ,Parklands Sports Club – Legacy,1498.0,7,1518.8
+NLM-EZ,Daystar University Men,1451.4,8,1519.3
+NLM-EZ,TUK Men,1449.7,9,1506.3
+NLM-EZ,Snippers Hockey Club (Makueni),1388.9,10,1521.1
+NLM-SZ,Bay Club,1624.1,1,1489.6
 NLM-SZ,Kisii Falcons,1613.4,2,1492.6
-NLM-SZ,Kisii University,1537.3,3,1498.4
+NLM-SZ,Kisii University,1542.0,3,1493.0
 NLM-SZ,Kabianga University,1499.5,4,1508.8
-NLM-SZ,Oyugis Hockey Club,1442.8,5,1507.0
+NLM-SZ,Oyugis Hockey Club,1437.9,5,1510.3
 NLM-SZ,Rongo University,1417.8,6,1513.7
 NLM-SZ,Gorillas Hockey CLub – Migori,1365.3,7,1522.4
 NLM-WZ,Kitale Hockey Club,1581.6,1,1486.4
@@ -30,45 +30,45 @@ NLM-WZ,Lakers Hockey Club Men,1508.5,4,1497.6
 NLM-WZ,Western Jaguars Dev,1504.5,5,1499.3
 NLM-WZ,GHF Blue Pirates II,1468.2,6,1505.3
 NLM-WZ,Nandi Hawks,1409.8,7,1515.0
-PLM,Butali Warriors,1591.6,1,1485.0
-PLM,Sikh Union Nairobi,1574.7,2,1485.8
-PLM,Western Jaguars,1571.7,3,1493.1
-PLM,Wazalendo,1549.2,4,1495.8
-PLM,Daikyo Heroes,1495.0,5,1490.4
+PLM,Butali Warriors,1597.7,1,1483.4
+PLM,Sikh Union Nairobi,1574.7,2,1485.5
+PLM,Western Jaguars,1571.7,3,1493.5
+PLM,Wazalendo,1549.2,4,1496.2
+PLM,Daikyo Heroes,1495.0,5,1490.0
 PLM,Parklands Sports Club,1477.2,6,1511.4
-PLM,USIU – A,1472.1,7,1494.3
-PLM,Kenya Police,1461.6,8,1506.2
-PLM,Kisumu Youngsters,1455.2,9,1506.9
+PLM,USIU – A,1466.0,7,1502.2
+PLM,Kenya Police,1461.6,8,1506.5
+PLM,Kisumu Youngsters,1455.2,9,1507.3
 PLM,Greensharks,1351.6,10,1518.8
-PLW,Blazers Hockey Club,1636.4,1,1490.3
-PLW,Strathmore University Ladies,1574.7,2,1499.0
-PLW,Lakers Hockey Club,1537.4,3,1498.4
-PLW,Kisumu Queens,1533.0,4,1495.6
-PLW,USIU – A Ladies,1509.1,5,1486.8
-PLW,Amira Sailors Hockey Club,1495.7,6,1495.3
-PLW,UON Ladies,1490.4,7,1503.7
-PLW,Kenyatta University Ladies,1459.6,8,1500.4
+PLW,Blazers Hockey Club,1644.1,1,1480.0
+PLW,Strathmore University Ladies,1559.3,2,1504.5
+PLW,Lakers Hockey Club,1544.6,3,1503.9
+PLW,Kisumu Queens,1533.7,4,1496.3
+PLW,USIU – A Ladies,1524.6,5,1490.5
+PLW,Amira Sailors Hockey Club,1497.3,6,1488.5
+PLW,UON Ladies,1490.5,7,1501.5
+PLW,Kenyatta University Ladies,1459.5,8,1499.8
 PLW,Sliders Hockey Club,1395.8,9,1511.6
-PLW,JKUAT Ladies,1367.9,10,1502.3
-SLM,KCA University,1561.0,1,1492.7
-SLM,Strathmore University,1557.2,2,1494.4
-SLM,GHF Blue Pirates,1527.6,3,1495.4
-SLM,Mvita XI,1520.0,4,1495.7
-SLM,Parkroad Badgers,1497.0,5,1499.1
-SLM,Kenyatta University Men,1492.8,6,1528.1
-SLM,Impala,1491.7,7,1505.2
-SLM,UON Men,1483.3,8,1504.3
-SLM,UOE Men,1476.8,9,1542.4
-SLM,Nakuru Hockey Club,1473.6,10,1501.0
-SLM,Parkroad Tigers,1465.9,11,1506.5
-SLM,Wazalendo Masters,1453.1,12,1508.6
-SLW,Twinkle Hockey Club,1619.1,1,1487.3
-SLW,Lakers Hockey Club – B,1552.8,2,1475.8
-SLW,Wazalendo Pearls,1539.7,3,1510.0
+PLW,JKUAT Ladies,1350.6,10,1513.6
+SLM,KCA University,1566.0,1,1489.1
+SLM,Strathmore University,1556.1,2,1495.7
+SLM,GHF Blue Pirates,1527.6,3,1499.1
+SLM,Mvita XI,1520.0,4,1499.7
+SLM,Parkroad Badgers,1510.3,5,1491.2
+SLM,Impala,1506.6,6,1508.5
+SLM,UON Men,1483.3,7,1508.9
+SLM,UOE Men,1476.8,8,1541.9
+SLM,Nakuru Hockey Club,1473.6,9,1506.4
+SLM,Kenyatta University Men,1465.6,10,1518.5
+SLM,Wazalendo Masters,1461.4,11,1511.6
+SLM,Parkroad Tigers,1452.6,12,1510.1
+SLW,Twinkle Hockey Club,1619.1,1,1489.4
+SLW,Lakers Hockey Club – B,1552.8,2,1471.8
+SLW,Wazalendo Pearls,1552.1,3,1499.2
 SLW,GHF Rift Pirates Ladies,1520.3,4,1504.6
 SLW,Black Tigresses,1498.8,5,1619.1
-SLW,Mombasa Sports Club Ladies,1478.6,6,1508.3
-SLW,Swans Hockey Club,1477.6,7,1521.1
-SLW,Gorillas Hockey Club – Ladies,1448.5,8,1540.8
-SLW,Daystar University Ladies,1439.4,9,1526.0
-SLW,Kisii Uni Ladies,1425.1,10,1561.3
+SLW,Mombasa Sports Club Ladies,1478.6,6,1512.6
+SLW,Swans Hockey Club,1477.6,7,1525.5
+SLW,Daystar University Ladies,1450.5,8,1514.8
+SLW,Gorillas Hockey Club – Ladies,1448.5,9,1545.5
+SLW,Kisii Uni Ladies,1401.6,10,1541.3
