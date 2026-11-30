@@ -1,9 +1,9 @@
 Competition,EloRankCorrelation,PythagoreanRankCorrelation,BetterModel
 NLM-CZ,1.0,0.86,Elo
-NLM-EZ,0.9,0.94,Pythagorean
+NLM-EZ,0.99,0.98,Elo
 NLM-SZ,1.0,0.96,Elo
 NLM-WZ,0.86,0.89,Pythagorean
-PLM,0.99,0.96,Elo
-PLW,0.95,0.95,Tied
-SLM,0.74,0.94,Pythagorean
-SLW,0.89,0.98,Pythagorean
+PLM,0.99,0.94,Elo
+PLW,0.89,0.96,Pythagorean
+SLM,0.84,0.92,Pythagorean
+SLW,0.98,0.95,Elo
