@@ -1,37 +1,37 @@
 Competition,Team,Venue,Played,Wins,Draws,Losses,GF,GA,Points
 NLM-CZ,Chuka University,Away,6,2,3,1,13,10,9
-NLM-CZ,Chuka University,Home,5,3,1,1,14,3,10
+NLM-CZ,Chuka University,Home,6,4,1,1,19,3,13
 NLM-CZ,Egerton Uni Sharks,Away,6,2,3,1,7,2,9
 NLM-CZ,Egerton Uni Sharks,Home,6,0,4,2,2,5,4
 NLM-CZ,GHF Rift Pirates Men,Away,6,4,2,0,13,8,14
 NLM-CZ,GHF Rift Pirates Men,Home,6,4,2,0,14,7,14
 NLM-CZ,JKUAT,Away,6,2,3,1,12,4,9
 NLM-CZ,JKUAT,Home,6,2,2,2,9,7,8
-NLM-CZ,Maasai Mara Hockey Team,Away,4,1,1,2,5,9,4
+NLM-CZ,Maasai Mara Hockey Team,Away,6,1,1,4,5,19,4
 NLM-CZ,Maasai Mara Hockey Team,Home,6,3,3,0,15,3,12
 NLM-CZ,Multimedia University,Away,6,0,1,5,0,15,1
 NLM-CZ,Multimedia University,Home,6,0,1,5,3,19,1
 NLM-CZ,Thika Rovers,Away,6,2,1,3,9,14,7
-NLM-CZ,Thika Rovers,Home,5,1,1,3,5,15,4
+NLM-CZ,Thika Rovers,Home,6,2,1,3,10,15,7
 NLM-EZ,Black Tigers,Away,8,3,1,4,13,13,10
-NLM-EZ,Black Tigers,Home,6,5,0,1,11,4,15
-NLM-EZ,Daystar University Men,Away,7,2,2,3,6,15,8
-NLM-EZ,Daystar University Men,Home,6,1,0,5,5,12,3
-NLM-EZ,Gorillas,Away,6,4,1,1,11,8,13
+NLM-EZ,Black Tigers,Home,7,5,0,2,12,7,15
+NLM-EZ,Daystar University Men,Away,8,3,2,3,10,15,11
+NLM-EZ,Daystar University Men,Home,7,2,0,5,6,12,6
+NLM-EZ,Gorillas,Away,8,4,1,3,12,13,13
 NLM-EZ,Gorillas,Home,7,2,2,3,7,8,8
 NLM-EZ,Mombasa Sports Club,Away,9,7,2,0,21,8,23
-NLM-EZ,Mombasa Sports Club,Home,5,0,4,1,4,6,4
+NLM-EZ,Mombasa Sports Club,Home,7,2,4,1,7,6,10
 NLM-EZ,Mombasa West,Away,7,4,2,1,11,6,14
-NLM-EZ,Mombasa West,Home,5,1,1,3,6,8,4
-NLM-EZ,Parklands Sports Club – Legacy,Away,7,2,3,2,10,10,9
+NLM-EZ,Mombasa West,Home,7,3,1,3,11,10,10
+NLM-EZ,Parklands Sports Club – Legacy,Away,8,3,3,2,13,11,12
 NLM-EZ,Parklands Sports Club – Legacy,Home,7,2,3,2,13,14,9
-NLM-EZ,Snippers Hockey Club (Makueni),Away,6,0,1,5,2,10,1
-NLM-EZ,Snippers Hockey Club (Makueni),Home,9,0,1,8,9,22,1
-NLM-EZ,TUK Men,Away,4,0,1,3,2,7,1
-NLM-EZ,TUK Men,Home,5,1,1,3,6,11,4
-NLM-EZ,Ulinzi Patriots,Away,6,5,1,0,13,5,16
-NLM-EZ,Ulinzi Patriots,Home,8,5,2,1,20,7,17
-NLM-EZ,UoN Cubs,Away,6,4,0,2,14,7,12
+NLM-EZ,Snippers Hockey Club (Makueni),Away,7,0,1,6,2,11,1
+NLM-EZ,Snippers Hockey Club (Makueni),Home,10,0,1,9,10,25,1
+NLM-EZ,TUK Men,Away,5,0,1,4,2,12,1
+NLM-EZ,TUK Men,Home,6,1,1,4,6,15,4
+NLM-EZ,Ulinzi Patriots,Away,7,6,1,0,16,6,19
+NLM-EZ,Ulinzi Patriots,Home,9,6,2,1,25,7,20
+NLM-EZ,UoN Cubs,Away,8,4,0,4,15,10,12
 NLM-EZ,UoN Cubs,Home,8,4,0,4,8,11,12
 NLM-SZ,Bay Club,Away,7,7,0,0,22,2,21
 NLM-SZ,Bay Club,Home,6,4,1,1,15,5,13
@@ -61,22 +61,22 @@ NLM-WZ,Nandi Hawks,Away,6,0,2,4,3,22,2
 NLM-WZ,Nandi Hawks,Home,6,1,1,4,3,7,4
 NLM-WZ,Western Jaguars Dev,Away,6,2,1,3,5,9,7
 NLM-WZ,Western Jaguars Dev,Home,6,3,2,1,9,6,11
-PLM,Butali Warriors,Away,8,4,3,1,18,9,15
+PLM,Butali Warriors,Away,9,4,4,1,18,9,16
 PLM,Butali Warriors,Home,9,6,3,0,24,11,21
 PLM,Daikyo Heroes,Away,9,3,1,5,13,21,10
-PLM,Daikyo Heroes,Home,8,4,1,3,15,11,13
-PLM,Greensharks,Away,8,0,0,8,5,22,0
+PLM,Daikyo Heroes,Home,9,4,2,3,15,11,14
+PLM,Greensharks,Away,9,0,0,9,7,25,0
 PLM,Greensharks,Home,9,0,1,8,6,24,1
-PLM,Kenya Police,Away,8,1,2,5,9,22,5
+PLM,Kenya Police,Away,9,1,2,6,9,25,5
 PLM,Kenya Police,Home,9,4,3,2,16,11,15
 PLM,Kisumu Youngsters,Away,9,1,1,7,11,24,4
 PLM,Kisumu Youngsters,Home,9,4,1,4,12,9,13
 PLM,Parklands Sports Club,Away,9,5,0,4,11,12,15
-PLM,Parklands Sports Club,Home,8,2,2,4,13,18,8
+PLM,Parklands Sports Club,Home,9,3,2,4,16,20,11
 PLM,Sikh Union Nairobi,Away,9,3,4,2,19,13,13
 PLM,Sikh Union Nairobi,Home,9,7,1,1,24,11,22
 PLM,USIU – A,Away,8,3,0,5,11,19,9
-PLM,USIU – A,Home,8,4,0,4,12,18,12
+PLM,USIU – A,Home,9,5,0,4,15,18,15
 PLM,Wazalendo,Away,9,3,3,3,16,13,12
 PLM,Wazalendo,Home,8,5,2,1,18,7,17
 PLM,Western Jaguars,Away,9,5,1,3,17,11,16
@@ -84,11 +84,11 @@ PLM,Western Jaguars,Home,9,7,1,1,26,10,22
 PLW,Amira Sailors Hockey Club,Away,9,5,2,2,9,5,17
 PLW,Amira Sailors Hockey Club,Home,9,3,2,4,9,9,11
 PLW,Blazers Hockey Club,Away,9,8,1,0,25,2,25
-PLW,Blazers Hockey Club,Home,8,6,1,1,24,2,19
-PLW,JKUAT Ladies,Away,7,1,0,6,3,25,3
+PLW,Blazers Hockey Club,Home,9,7,1,1,26,3,22
+PLW,JKUAT Ladies,Away,8,1,1,6,4,26,4
 PLW,JKUAT Ladies,Home,9,0,1,8,3,30,1
-PLW,Kenyatta University Ladies,Away,8,2,2,4,5,12,8
-PLW,Kenyatta University Ladies,Home,8,2,3,3,9,15,9
+PLW,Kenyatta University Ladies,Away,9,3,2,4,8,14,11
+PLW,Kenyatta University Ladies,Home,9,2,3,4,9,19,9
 PLW,Kisumu Queens,Away,9,4,2,3,10,6,14
 PLW,Kisumu Queens,Home,9,3,5,1,9,3,14
 PLW,Lakers Hockey Club,Away,9,5,1,3,17,7,16
@@ -96,35 +96,35 @@ PLW,Lakers Hockey Club,Home,9,4,3,2,12,9,15
 PLW,Sliders Hockey Club,Away,9,1,2,6,5,17,5
 PLW,Sliders Hockey Club,Home,9,2,1,6,7,20,7
 PLW,Strathmore University Ladies,Away,9,5,4,0,23,5,19
-PLW,Strathmore University Ladies,Home,7,2,2,3,4,7,8
+PLW,Strathmore University Ladies,Home,8,2,2,4,6,10,8
 PLW,UON Ladies,Away,9,2,5,2,10,15,11
-PLW,UON Ladies,Home,8,1,2,5,10,10,5
-PLW,USIU – A Ladies,Away,7,3,2,2,8,7,11
+PLW,UON Ladies,Home,9,1,3,5,11,11,6
+PLW,USIU – A Ladies,Away,9,4,2,3,13,9,14
 PLW,USIU – A Ladies,Home,9,5,1,3,14,10,16
-SLM,GHF Blue Pirates,Away,3,2,1,0,4,1,7
+SLM,GHF Blue Pirates,Away,5,3,2,0,7,3,11
 SLM,GHF Blue Pirates,Home,4,3,0,1,7,4,9
 SLM,Impala,Away,5,1,3,1,12,14,6
-SLM,Impala,Home,6,2,3,1,10,9,9
+SLM,Impala,Home,7,2,4,1,11,10,10
 SLM,KCA University,Away,4,4,0,0,15,3,12
-SLM,KCA University,Home,6,3,1,2,16,11,10
-SLM,Kenyatta University Men,Away,2,0,1,1,3,5,1
+SLM,KCA University,Home,7,3,1,3,16,12,10
+SLM,Kenyatta University Men,Away,3,0,1,2,3,7,1
 SLM,Kenyatta University Men,Home,4,0,2,2,4,7,2
 SLM,Mvita XI,Away,5,3,0,2,7,7,9
-SLM,Mvita XI,Home,3,1,2,0,8,6,5
+SLM,Mvita XI,Home,5,2,2,1,11,8,8
 SLM,Nakuru Hockey Club,Away,6,1,1,4,9,15,4
 SLM,Nakuru Hockey Club,Home,3,0,2,1,3,4,2
-SLM,Parkroad Badgers,Away,5,3,1,1,11,6,10
-SLM,Parkroad Badgers,Home,6,2,0,4,11,14,6
-SLM,Parkroad Tigers,Away,3,1,0,2,5,8,3
-SLM,Parkroad Tigers,Home,6,2,0,4,7,18,6
+SLM,Parkroad Badgers,Away,6,3,2,1,13,8,11
+SLM,Parkroad Badgers,Home,7,2,0,5,13,17,6
+SLM,Parkroad Tigers,Away,4,2,0,2,6,8,6
+SLM,Parkroad Tigers,Home,7,2,1,4,7,18,7
 SLM,Strathmore University,Away,7,4,2,1,16,7,14
 SLM,Strathmore University,Home,4,2,2,0,10,5,8
-SLM,UOE Men,Away,1,0,0,1,0,2,0
+SLM,UOE Men,Away,3,0,1,2,3,6,1
 SLM,UOE Men,Home,1,0,0,1,2,4,0
-SLM,UON Men,Away,3,1,1,1,3,3,4
+SLM,UON Men,Away,4,2,1,1,5,4,7
 SLM,UON Men,Home,4,2,0,2,6,8,6
 SLM,Wazalendo Masters,Away,7,1,2,4,11,15,5
-SLM,Wazalendo Masters,Home,4,1,0,3,2,6,3
+SLM,Wazalendo Masters,Home,6,2,1,3,7,10,7
 SLW,Black Tigresses,Home,1,0,1,0,0,0,1
 SLW,Daystar University Ladies,Away,5,1,0,4,3,9,3
 SLW,Daystar University Ladies,Home,7,2,0,5,5,13,6

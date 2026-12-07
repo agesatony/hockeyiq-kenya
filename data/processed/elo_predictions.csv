@@ -39,6 +39,8 @@ NLM-CZ,Multimedia University,JKUAT,0.404,0.0,0.16321600000000003
 NLM-CZ,Chuka University,Egerton Uni Sharks,0.624,0.5,0.015375999999999999
 NLM-CZ,Multimedia University,Thika Rovers,0.475,0.0,0.225625
 NLM-CZ,Maasai Mara Hockey Team,Thika Rovers,0.609,1.0,0.15288100000000002
+NLM-CZ,Thika Rovers,Maasai Mara Hockey Team,0.444,1.0,0.3091360000000001
+NLM-CZ,Chuka University,Maasai Mara Hockey Team,0.612,1.0,0.150544
 NLM-EZ,Black Tigers,UoN Cubs,0.55,1.0,0.20249999999999996
 NLM-EZ,TUK Men,Gorillas,0.55,0.0,0.30250000000000005
 NLM-EZ,Gorillas,Ulinzi Patriots,0.563,0.0,0.31696899999999995
@@ -105,6 +107,15 @@ NLM-EZ,Daystar University Men,Black Tigers,0.449,0.0,0.201601
 NLM-EZ,Mombasa Sports Club,Ulinzi Patriots,0.541,0.0,0.292681
 NLM-EZ,Parklands Sports Club – Legacy,Gorillas,0.529,0.5,0.0008410000000000015
 NLM-EZ,Snippers Hockey Club (Makueni),TUK Men,0.476,0.5,0.000576000000000001
+NLM-EZ,Black Tigers,Ulinzi Patriots,0.468,0.0,0.21902400000000002
+NLM-EZ,Mombasa Sports Club,Gorillas,0.617,1.0,0.146689
+NLM-EZ,Mombasa West,UoN Cubs,0.545,1.0,0.20702499999999996
+NLM-EZ,Snippers Hockey Club (Makueni),Parklands Sports Club – Legacy,0.401,0.0,0.16080100000000003
+NLM-EZ,TUK Men,Daystar University Men,0.547,0.0,0.29920900000000006
+NLM-EZ,Mombasa Sports Club,UoN Cubs,0.63,1.0,0.1369
+NLM-EZ,Mombasa West,Gorillas,0.58,1.0,0.17640000000000003
+NLM-EZ,Ulinzi Patriots,TUK Men,0.782,1.0,0.04752399999999999
+NLM-EZ,Daystar University Men,Snippers Hockey Club (Makueni),0.665,1.0,0.11222499999999998
 NLM-SZ,Bay Club,Kisii Falcons,0.55,0.0,0.30250000000000005
 NLM-SZ,Oyugis Hockey Club,Kisii Falcons,0.53,0.0,0.28090000000000004
 NLM-SZ,Kisii Falcons,Gorillas Hockey CLub – Migori,0.612,1.0,0.150544
@@ -276,6 +287,9 @@ PLM,USIU – A,Western Jaguars,0.4,0.0,0.16000000000000003
 PLM,Butali Warriors,Sikh Union Nairobi,0.583,0.5,0.006888999999999994
 PLM,Daikyo Heroes,Western Jaguars,0.426,0.0,0.181476
 PLM,USIU – A,Kisumu Youngsters,0.551,1.0,0.20160099999999995
+PLM,Daikyo Heroes,Butali Warriors,0.391,0.5,0.011880999999999997
+PLM,Parklands Sports Club,Greensharks,0.716,1.0,0.08065600000000002
+PLM,USIU – A,Kenya Police,0.559,1.0,0.19448099999999996
 PLW,Blazers Hockey Club,Kenyatta University Ladies,0.55,1.0,0.20249999999999996
 PLW,Strathmore University Ladies,USIU – A Ladies,0.55,0.5,0.0025000000000000044
 PLW,UON Ladies,Amira Sailors Hockey Club,0.55,0.0,0.30250000000000005
@@ -360,7 +374,11 @@ PLW,Amira Sailors Hockey Club,Lakers Hockey Club,0.47,1.0,0.28090000000000004
 PLW,Blazers Hockey Club,UON Ladies,0.748,1.0,0.063504
 PLW,Blazers Hockey Club,Amira Sailors Hockey Club,0.752,0.0,0.565504
 PLW,JKUAT Ladies,Lakers Hockey Club,0.296,0.0,0.08761599999999999
-PLW,Amira Sailors Hockey Club,USIU – A Ladies,0.516,1.0,0.234256
+PLW,Blazers Hockey Club,USIU – A Ladies,0.698,1.0,0.09120400000000002
+PLW,Strathmore University Ladies,Kenyatta University Ladies,0.685,0.0,0.46922500000000006
+PLW,UON Ladies,JKUAT Ladies,0.731,0.5,0.05336099999999999
+PLW,Kenyatta University Ladies,USIU – A Ladies,0.467,0.0,0.21808900000000003
+PLW,Amira Sailors Hockey Club,USIU – A Ladies,0.497,1.0,0.253009
 SLM,Parkroad Badgers,Parkroad Tigers,0.55,0.0,0.30250000000000005
 SLM,UON Men,KCA University,0.55,0.0,0.30250000000000005
 SLM,Parkroad Badgers,KCA University,0.524,0.0,0.27457600000000004
@@ -412,6 +430,14 @@ SLM,Kenyatta University Men,Impala,0.531,0.0,0.281961
 SLM,GHF Blue Pirates,Nakuru Hockey Club,0.625,1.0,0.140625
 SLM,Strathmore University,Parkroad Tigers,0.689,1.0,0.09672100000000003
 SLM,UON Men,Mvita XI,0.498,1.0,0.252004
+SLM,KCA University,Parkroad Tigers,0.713,0.0,0.508369
+SLM,Mvita XI,UON Men,0.578,0.0,0.33408399999999994
+SLM,Wazalendo Masters,UOE Men,0.528,1.0,0.22278399999999998
+SLM,Impala,UOE Men,0.603,0.5,0.010608999999999995
+SLM,Mvita XI,Kenyatta University Men,0.602,1.0,0.15840400000000002
+SLM,Parkroad Tigers,GHF Blue Pirates,0.431,0.5,0.0047610000000000005
+SLM,Wazalendo Masters,Parkroad Badgers,0.491,0.5,8.100000000000014e-05
+SLM,Parkroad Badgers,GHF Blue Pirates,0.514,0.0,0.264196
 SLW,Black Tigresses,Twinkle Hockey Club,0.55,0.5,0.0025000000000000044
 SLW,Swans Hockey Club,Mombasa Sports Club Ladies,0.55,0.5,0.0025000000000000044
 SLW,Wazalendo Pearls,Twinkle Hockey Club,0.548,0.0,0.30030400000000007

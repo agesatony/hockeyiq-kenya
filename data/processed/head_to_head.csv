@@ -15,20 +15,20 @@ PLW,Blazers Hockey Club,Lakers Hockey Club,2,2,0,0
 PLW,Blazers Hockey Club,Sliders Hockey Club,2,2,0,0
 PLW,Blazers Hockey Club,Strathmore University Ladies,2,1,1,0
 PLW,Blazers Hockey Club,UON Ladies,2,1,1,0
-PLW,Blazers Hockey Club,USIU – A Ladies,1,1,0,0
+PLW,Blazers Hockey Club,USIU – A Ladies,2,2,0,0
 PLW,JKUAT Ladies,Kenyatta University Ladies,2,0,0,2
 PLW,JKUAT Ladies,Kisumu Queens,2,0,0,2
 PLW,JKUAT Ladies,Lakers Hockey Club,2,0,0,2
 PLW,JKUAT Ladies,Sliders Hockey Club,2,1,0,1
 PLW,JKUAT Ladies,Strathmore University Ladies,1,0,0,1
-PLW,JKUAT Ladies,UON Ladies,1,0,1,0
+PLW,JKUAT Ladies,UON Ladies,2,0,2,0
 PLW,JKUAT Ladies,USIU – A Ladies,2,0,0,2
 PLW,Kenyatta University Ladies,Kisumu Queens,2,0,1,1
 PLW,Kenyatta University Ladies,Lakers Hockey Club,2,0,0,2
 PLW,Kenyatta University Ladies,Sliders Hockey Club,2,0,2,0
-PLW,Kenyatta University Ladies,Strathmore University Ladies,1,0,0,1
+PLW,Kenyatta University Ladies,Strathmore University Ladies,2,1,0,1
 PLW,Kenyatta University Ladies,UON Ladies,2,1,1,0
-PLW,Kenyatta University Ladies,USIU – A Ladies,1,0,0,1
+PLW,Kenyatta University Ladies,USIU – A Ladies,2,0,0,2
 PLW,Kisumu Queens,Lakers Hockey Club,2,0,2,0
 PLW,Kisumu Queens,Sliders Hockey Club,2,2,0,0
 PLW,Kisumu Queens,Strathmore University Ladies,2,0,1,1
@@ -44,7 +44,7 @@ PLW,Sliders Hockey Club,USIU – A Ladies,2,1,0,1
 PLW,Strathmore University Ladies,UON Ladies,2,0,1,1
 PLW,Strathmore University Ladies,USIU – A Ladies,2,1,1,0
 PLW,UON Ladies,USIU – A Ladies,2,0,1,1
-PLM,Butali Warriors,Daikyo Heroes,1,1,0,0
+PLM,Butali Warriors,Daikyo Heroes,2,1,1,0
 PLM,Butali Warriors,Greensharks,2,2,0,0
 PLM,Butali Warriors,Kenya Police,2,0,2,0
 PLM,Butali Warriors,Kisumu Youngsters,2,1,0,1
@@ -63,7 +63,7 @@ PLM,Daikyo Heroes,Wazalendo,2,1,0,1
 PLM,Daikyo Heroes,Western Jaguars,2,0,0,2
 PLM,Greensharks,Kenya Police,2,0,0,2
 PLM,Greensharks,Kisumu Youngsters,2,0,0,2
-PLM,Greensharks,Parklands Sports Club,1,0,0,1
+PLM,Greensharks,Parklands Sports Club,2,0,0,2
 PLM,Greensharks,Sikh Union Nairobi,2,0,0,2
 PLM,Greensharks,USIU – A,2,0,0,2
 PLM,Greensharks,Wazalendo,2,0,0,2
@@ -71,7 +71,7 @@ PLM,Greensharks,Western Jaguars,2,0,0,2
 PLM,Kenya Police,Kisumu Youngsters,2,0,1,1
 PLM,Kenya Police,Parklands Sports Club,2,1,1,0
 PLM,Kenya Police,Sikh Union Nairobi,2,0,0,2
-PLM,Kenya Police,USIU – A,1,1,0,0
+PLM,Kenya Police,USIU – A,2,1,0,1
 PLM,Kenya Police,Wazalendo,2,1,0,1
 PLM,Kenya Police,Western Jaguars,2,0,1,1
 PLM,Kisumu Youngsters,Parklands Sports Club,2,0,0,2
@@ -92,6 +92,8 @@ PLM,Wazalendo,Western Jaguars,2,1,0,1
 SLM,GHF Blue Pirates,Impala,1,0,1,0
 SLM,GHF Blue Pirates,Mvita XI,1,0,0,1
 SLM,GHF Blue Pirates,Nakuru Hockey Club,2,2,0,0
+SLM,GHF Blue Pirates,Parkroad Badgers,1,1,0,0
+SLM,GHF Blue Pirates,Parkroad Tigers,1,0,1,0
 SLM,GHF Blue Pirates,Strathmore University,1,1,0,0
 SLM,GHF Blue Pirates,UOE Men,1,1,0,0
 SLM,GHF Blue Pirates,Wazalendo Masters,1,1,0,0
@@ -101,23 +103,25 @@ SLM,Impala,Mvita XI,1,0,1,0
 SLM,Impala,Nakuru Hockey Club,2,0,1,1
 SLM,Impala,Parkroad Badgers,1,1,0,0
 SLM,Impala,Strathmore University,2,0,2,0
+SLM,Impala,UOE Men,1,0,1,0
 SLM,Impala,UON Men,1,1,0,0
 SLM,Impala,Wazalendo Masters,1,0,1,0
 SLM,KCA University,Kenyatta University Men,1,0,1,0
 SLM,KCA University,Mvita XI,1,0,0,1
 SLM,KCA University,Nakuru Hockey Club,1,1,0,0
 SLM,KCA University,Parkroad Badgers,1,1,0,0
-SLM,KCA University,Parkroad Tigers,1,1,0,0
+SLM,KCA University,Parkroad Tigers,2,1,0,1
 SLM,KCA University,Strathmore University,1,0,0,1
 SLM,KCA University,UON Men,1,1,0,0
 SLM,KCA University,Wazalendo Masters,2,2,0,0
+SLM,Kenyatta University Men,Mvita XI,1,0,0,1
 SLM,Kenyatta University Men,Parkroad Badgers,2,0,1,1
 SLM,Kenyatta University Men,Strathmore University,1,0,1,0
 SLM,Kenyatta University Men,Wazalendo Masters,1,0,0,1
 SLM,Mvita XI,Nakuru Hockey Club,1,0,1,0
 SLM,Mvita XI,Parkroad Badgers,1,0,0,1
 SLM,Mvita XI,Parkroad Tigers,1,1,0,0
-SLM,Mvita XI,UON Men,1,0,0,1
+SLM,Mvita XI,UON Men,2,0,0,2
 SLM,Mvita XI,Wazalendo Masters,1,1,0,0
 SLM,Nakuru Hockey Club,Parkroad Badgers,1,0,0,1
 SLM,Nakuru Hockey Club,Parkroad Tigers,1,0,0,1
@@ -125,13 +129,14 @@ SLM,Nakuru Hockey Club,Wazalendo Masters,1,0,1,0
 SLM,Parkroad Badgers,Parkroad Tigers,2,1,0,1
 SLM,Parkroad Badgers,Strathmore University,1,0,0,1
 SLM,Parkroad Badgers,UON Men,1,1,0,0
-SLM,Parkroad Badgers,Wazalendo Masters,1,0,0,1
+SLM,Parkroad Badgers,Wazalendo Masters,2,0,1,1
 SLM,Parkroad Tigers,Strathmore University,2,0,0,2
 SLM,Parkroad Tigers,UON Men,1,0,0,1
 SLM,Parkroad Tigers,Wazalendo Masters,1,1,0,0
 SLM,Strathmore University,UOE Men,1,1,0,0
 SLM,Strathmore University,UON Men,1,0,1,0
 SLM,Strathmore University,Wazalendo Masters,1,1,0,0
+SLM,UOE Men,Wazalendo Masters,1,0,0,1
 SLM,UON Men,Wazalendo Masters,1,1,0,0
 SLW,Black Tigresses,Twinkle Hockey Club,1,0,1,0
 SLW,Daystar University Ladies,GHF Rift Pirates Ladies,2,0,0,2
@@ -174,17 +179,18 @@ NLM-EZ,Black Tigers,Mombasa West,1,0,0,1
 NLM-EZ,Black Tigers,Parklands Sports Club – Legacy,2,1,0,1
 NLM-EZ,Black Tigers,Snippers Hockey Club (Makueni),2,2,0,0
 NLM-EZ,Black Tigers,TUK Men,2,1,0,1
-NLM-EZ,Black Tigers,Ulinzi Patriots,1,0,0,1
+NLM-EZ,Black Tigers,Ulinzi Patriots,2,0,0,2
 NLM-EZ,Black Tigers,UoN Cubs,2,2,0,0
 NLM-EZ,Daystar University Men,Gorillas,1,0,0,1
 NLM-EZ,Daystar University Men,Mombasa Sports Club,1,0,1,0
 NLM-EZ,Daystar University Men,Mombasa West,2,2,0,0
 NLM-EZ,Daystar University Men,Parklands Sports Club – Legacy,2,0,1,1
-NLM-EZ,Daystar University Men,Snippers Hockey Club (Makueni),1,1,0,0
+NLM-EZ,Daystar University Men,Snippers Hockey Club (Makueni),2,2,0,0
+NLM-EZ,Daystar University Men,TUK Men,1,1,0,0
 NLM-EZ,Daystar University Men,Ulinzi Patriots,2,0,0,2
 NLM-EZ,Daystar University Men,UoN Cubs,2,0,0,2
-NLM-EZ,Gorillas,Mombasa Sports Club,1,0,1,0
-NLM-EZ,Gorillas,Mombasa West,1,0,0,1
+NLM-EZ,Gorillas,Mombasa Sports Club,2,0,1,1
+NLM-EZ,Gorillas,Mombasa West,2,0,0,2
 NLM-EZ,Gorillas,Parklands Sports Club – Legacy,2,0,2,0
 NLM-EZ,Gorillas,Snippers Hockey Club (Makueni),2,2,0,0
 NLM-EZ,Gorillas,TUK Men,2,2,0,0
@@ -195,24 +201,25 @@ NLM-EZ,Mombasa Sports Club,Parklands Sports Club – Legacy,2,1,1,0
 NLM-EZ,Mombasa Sports Club,Snippers Hockey Club (Makueni),2,2,0,0
 NLM-EZ,Mombasa Sports Club,TUK Men,1,1,0,0
 NLM-EZ,Mombasa Sports Club,Ulinzi Patriots,2,0,1,1
-NLM-EZ,Mombasa Sports Club,UoN Cubs,2,2,0,0
+NLM-EZ,Mombasa Sports Club,UoN Cubs,3,3,0,0
 NLM-EZ,Mombasa West,Parklands Sports Club – Legacy,1,0,1,0
 NLM-EZ,Mombasa West,Snippers Hockey Club (Makueni),1,1,0,0
 NLM-EZ,Mombasa West,TUK Men,1,1,0,0
 NLM-EZ,Mombasa West,Ulinzi Patriots,2,0,1,1
-NLM-EZ,Mombasa West,UoN Cubs,1,1,0,0
-NLM-EZ,Parklands Sports Club – Legacy,Snippers Hockey Club (Makueni),1,1,0,0
+NLM-EZ,Mombasa West,UoN Cubs,2,2,0,0
+NLM-EZ,Parklands Sports Club – Legacy,Snippers Hockey Club (Makueni),2,2,0,0
 NLM-EZ,Parklands Sports Club – Legacy,Ulinzi Patriots,2,1,1,0
 NLM-EZ,Parklands Sports Club – Legacy,UoN Cubs,2,0,0,2
 NLM-EZ,Snippers Hockey Club (Makueni),TUK Men,2,0,2,0
 NLM-EZ,Snippers Hockey Club (Makueni),Ulinzi Patriots,2,0,0,2
 NLM-EZ,Snippers Hockey Club (Makueni),UoN Cubs,2,0,0,2
+NLM-EZ,TUK Men,Ulinzi Patriots,1,0,0,1
 NLM-EZ,TUK Men,UoN Cubs,1,0,0,1
 NLM-EZ,Ulinzi Patriots,UoN Cubs,1,1,0,0
 NLM-CZ,Chuka University,Egerton Uni Sharks,2,0,2,0
 NLM-CZ,Chuka University,GHF Rift Pirates Men,2,0,1,1
 NLM-CZ,Chuka University,JKUAT,2,2,0,0
-NLM-CZ,Chuka University,Maasai Mara Hockey Team,1,0,0,1
+NLM-CZ,Chuka University,Maasai Mara Hockey Team,2,1,0,1
 NLM-CZ,Chuka University,Multimedia University,2,2,0,0
 NLM-CZ,Chuka University,Thika Rovers,2,1,1,0
 NLM-CZ,Egerton Uni Sharks,GHF Rift Pirates Men,2,0,0,2
@@ -228,7 +235,7 @@ NLM-CZ,JKUAT,Maasai Mara Hockey Team,2,1,1,0
 NLM-CZ,JKUAT,Multimedia University,2,2,0,0
 NLM-CZ,JKUAT,Thika Rovers,2,1,1,0
 NLM-CZ,Maasai Mara Hockey Team,Multimedia University,2,2,0,0
-NLM-CZ,Maasai Mara Hockey Team,Thika Rovers,1,1,0,0
+NLM-CZ,Maasai Mara Hockey Team,Thika Rovers,2,1,0,1
 NLM-CZ,Multimedia University,Thika Rovers,2,0,0,2
 NLM-WZ,Fire Flickers,GHF Blue Pirates II,2,2,0,0
 NLM-WZ,Fire Flickers,Kaimosi Uni,2,1,1,0

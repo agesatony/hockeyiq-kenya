@@ -1,21 +1,21 @@
 ,Competition_x,Team_x,Matches_x,CleanSheets,CleanSheetRate,Competition_y,Team_y,Matches_y,FailedToScore,Rate
-0,NLM-CZ,Chuka University,11,5,0.45,NLM-CZ,Chuka University,11,1,0.09
+0,NLM-CZ,Chuka University,12,6,0.5,NLM-CZ,Chuka University,12,1,0.08
 1,NLM-CZ,Egerton Uni Sharks,12,7,0.58,NLM-CZ,Egerton Uni Sharks,12,7,0.58
 2,NLM-CZ,GHF Rift Pirates Men,12,2,0.17,NLM-CZ,GHF Rift Pirates Men,12,0,0.0
 3,NLM-CZ,JKUAT,12,4,0.33,NLM-CZ,JKUAT,12,4,0.33
-4,NLM-CZ,Maasai Mara Hockey Team,10,5,0.5,NLM-CZ,Maasai Mara Hockey Team,10,3,0.3
+4,NLM-CZ,Maasai Mara Hockey Team,12,5,0.42,NLM-CZ,Maasai Mara Hockey Team,12,5,0.42
 5,NLM-CZ,Multimedia University,12,2,0.17,NLM-CZ,Multimedia University,12,9,0.75
-6,NLM-CZ,Thika Rovers,11,3,0.27,NLM-CZ,Thika Rovers,11,4,0.36
-7,NLM-EZ,Black Tigers,14,3,0.21,NLM-EZ,Black Tigers,14,1,0.07
-8,NLM-EZ,Daystar University Men,13,3,0.23,NLM-EZ,Daystar University Men,13,5,0.38
-9,NLM-EZ,Gorillas,13,4,0.31,NLM-EZ,Gorillas,13,1,0.08
-10,NLM-EZ,Mombasa Sports Club,14,4,0.29,NLM-EZ,Mombasa Sports Club,14,2,0.14
-11,NLM-EZ,Mombasa West,12,3,0.25,NLM-EZ,Mombasa West,12,4,0.33
-12,NLM-EZ,Parklands Sports Club – Legacy,14,2,0.14,NLM-EZ,Parklands Sports Club – Legacy,14,1,0.07
-13,NLM-EZ,Snippers Hockey Club (Makueni),15,0,0.0,NLM-EZ,Snippers Hockey Club (Makueni),15,6,0.4
-14,NLM-EZ,TUK Men,9,0,0.0,NLM-EZ,TUK Men,9,3,0.33
-15,NLM-EZ,Ulinzi Patriots,14,6,0.43,NLM-EZ,Ulinzi Patriots,14,1,0.07
-16,NLM-EZ,UoN Cubs,14,3,0.21,NLM-EZ,UoN Cubs,14,4,0.29
+6,NLM-CZ,Thika Rovers,12,4,0.33,NLM-CZ,Thika Rovers,12,4,0.33
+7,NLM-EZ,Black Tigers,15,3,0.2,NLM-EZ,Black Tigers,15,1,0.07
+8,NLM-EZ,Daystar University Men,15,5,0.33,NLM-EZ,Daystar University Men,15,5,0.33
+9,NLM-EZ,Gorillas,15,4,0.27,NLM-EZ,Gorillas,15,2,0.13
+10,NLM-EZ,Mombasa Sports Club,16,6,0.38,NLM-EZ,Mombasa Sports Club,16,2,0.12
+11,NLM-EZ,Mombasa West,14,3,0.21,NLM-EZ,Mombasa West,14,4,0.29
+12,NLM-EZ,Parklands Sports Club – Legacy,15,2,0.13,NLM-EZ,Parklands Sports Club – Legacy,15,1,0.07
+13,NLM-EZ,Snippers Hockey Club (Makueni),17,0,0.0,NLM-EZ,Snippers Hockey Club (Makueni),17,7,0.41
+14,NLM-EZ,TUK Men,11,0,0.0,NLM-EZ,TUK Men,11,5,0.45
+15,NLM-EZ,Ulinzi Patriots,16,7,0.44,NLM-EZ,Ulinzi Patriots,16,1,0.06
+16,NLM-EZ,UoN Cubs,16,3,0.19,NLM-EZ,UoN Cubs,16,5,0.31
 17,NLM-SZ,Bay Club,13,8,0.62,NLM-SZ,Bay Club,13,0,0.0
 18,NLM-SZ,Gorillas Hockey CLub – Migori,12,0,0.0,NLM-SZ,Gorillas Hockey CLub – Migori,12,6,0.5
 19,NLM-SZ,Kabianga University,13,5,0.38,NLM-SZ,Kabianga University,13,6,0.46
@@ -30,38 +30,38 @@
 28,NLM-WZ,Lakers Hockey Club Men,11,3,0.27,NLM-WZ,Lakers Hockey Club Men,11,2,0.18
 29,NLM-WZ,Nandi Hawks,12,1,0.08,NLM-WZ,Nandi Hawks,12,7,0.58
 30,NLM-WZ,Western Jaguars Dev,12,2,0.17,NLM-WZ,Western Jaguars Dev,12,4,0.33
-31,PLM,Butali Warriors,17,4,0.24,PLM,Butali Warriors,17,2,0.12
-32,PLM,Daikyo Heroes,17,2,0.12,PLM,Daikyo Heroes,17,4,0.24
-33,PLM,Greensharks,17,0,0.0,PLM,Greensharks,17,9,0.53
-34,PLM,Kenya Police,17,4,0.24,PLM,Kenya Police,17,5,0.29
+31,PLM,Butali Warriors,18,5,0.28,PLM,Butali Warriors,18,3,0.17
+32,PLM,Daikyo Heroes,18,3,0.17,PLM,Daikyo Heroes,18,5,0.28
+33,PLM,Greensharks,18,0,0.0,PLM,Greensharks,18,9,0.5
+34,PLM,Kenya Police,18,4,0.22,PLM,Kenya Police,18,6,0.33
 35,PLM,Kisumu Youngsters,18,4,0.22,PLM,Kisumu Youngsters,18,4,0.22
-36,PLM,Parklands Sports Club,17,3,0.18,PLM,Parklands Sports Club,17,1,0.06
+36,PLM,Parklands Sports Club,18,3,0.17,PLM,Parklands Sports Club,18,1,0.06
 37,PLM,Sikh Union Nairobi,18,4,0.22,PLM,Sikh Union Nairobi,18,1,0.06
-38,PLM,USIU – A,16,3,0.19,PLM,USIU – A,16,4,0.25
+38,PLM,USIU – A,17,4,0.24,PLM,USIU – A,17,4,0.24
 39,PLM,Wazalendo,17,6,0.35,PLM,Wazalendo,17,2,0.12
 40,PLM,Western Jaguars,18,5,0.28,PLM,Western Jaguars,18,3,0.17
 41,PLW,Amira Sailors Hockey Club,18,11,0.61,PLW,Amira Sailors Hockey Club,18,7,0.39
-42,PLW,Blazers Hockey Club,17,13,0.76,PLW,Blazers Hockey Club,17,2,0.12
-43,PLW,JKUAT Ladies,16,0,0.0,PLW,JKUAT Ladies,16,12,0.75
-44,PLW,Kenyatta University Ladies,16,5,0.31,PLW,Kenyatta University Ladies,16,5,0.31
+42,PLW,Blazers Hockey Club,18,13,0.72,PLW,Blazers Hockey Club,18,2,0.11
+43,PLW,JKUAT Ladies,17,0,0.0,PLW,JKUAT Ladies,17,12,0.71
+44,PLW,Kenyatta University Ladies,18,5,0.28,PLW,Kenyatta University Ladies,18,6,0.33
 45,PLW,Kisumu Queens,18,10,0.56,PLW,Kisumu Queens,18,9,0.5
 46,PLW,Lakers Hockey Club,18,6,0.33,PLW,Lakers Hockey Club,18,5,0.28
 47,PLW,Sliders Hockey Club,18,5,0.28,PLW,Sliders Hockey Club,18,12,0.67
-48,PLW,Strathmore University Ladies,16,9,0.56,PLW,Strathmore University Ladies,16,3,0.19
-49,PLW,UON Ladies,17,2,0.12,PLW,UON Ladies,17,6,0.35
-50,PLW,USIU – A Ladies,16,7,0.44,PLW,USIU – A Ladies,16,7,0.44
-51,SLM,GHF Blue Pirates,7,4,0.57,SLM,GHF Blue Pirates,7,1,0.14
-52,SLM,Impala,11,0,0.0,SLM,Impala,11,1,0.09
-53,SLM,KCA University,10,3,0.3,SLM,KCA University,10,0,0.0
-54,SLM,Kenyatta University Men,6,1,0.17,SLM,Kenyatta University Men,6,2,0.33
-55,SLM,Mvita XI,8,2,0.25,SLM,Mvita XI,8,1,0.12
+48,PLW,Strathmore University Ladies,17,9,0.53,PLW,Strathmore University Ladies,17,3,0.18
+49,PLW,UON Ladies,18,2,0.11,PLW,UON Ladies,18,6,0.33
+50,PLW,USIU – A Ladies,18,8,0.44,PLW,USIU – A Ladies,18,7,0.39
+51,SLM,GHF Blue Pirates,9,5,0.56,SLM,GHF Blue Pirates,9,2,0.22
+52,SLM,Impala,12,0,0.0,SLM,Impala,12,1,0.08
+53,SLM,KCA University,11,3,0.27,SLM,KCA University,11,1,0.09
+54,SLM,Kenyatta University Men,7,1,0.14,SLM,Kenyatta University Men,7,3,0.43
+55,SLM,Mvita XI,10,3,0.3,SLM,Mvita XI,10,1,0.1
 56,SLM,Nakuru Hockey Club,9,0,0.0,SLM,Nakuru Hockey Club,9,2,0.22
-57,SLM,Parkroad Badgers,11,2,0.18,SLM,Parkroad Badgers,11,1,0.09
-58,SLM,Parkroad Tigers,9,1,0.11,SLM,Parkroad Tigers,9,1,0.11
+57,SLM,Parkroad Badgers,13,2,0.15,SLM,Parkroad Badgers,13,1,0.08
+58,SLM,Parkroad Tigers,11,3,0.27,SLM,Parkroad Tigers,11,2,0.18
 59,SLM,Strathmore University,11,2,0.18,SLM,Strathmore University,11,1,0.09
-60,SLM,UOE Men,2,0,0.0,SLM,UOE Men,2,1,0.5
-61,SLM,UON Men,7,1,0.14,SLM,UON Men,7,1,0.14
-62,SLM,Wazalendo Masters,11,1,0.09,SLM,Wazalendo Masters,11,5,0.45
+60,SLM,UOE Men,4,0,0.0,SLM,UOE Men,4,1,0.25
+61,SLM,UON Men,8,1,0.12,SLM,UON Men,8,1,0.12
+62,SLM,Wazalendo Masters,13,1,0.08,SLM,Wazalendo Masters,13,5,0.38
 63,SLW,Black Tigresses,1,1,1.0,SLW,Black Tigresses,1,1,1.0
 64,SLW,Daystar University Ladies,12,2,0.17,SLW,Daystar University Ladies,12,8,0.67
 65,SLW,GHF Rift Pirates Ladies,8,3,0.38,SLW,GHF Rift Pirates Ladies,8,1,0.12
