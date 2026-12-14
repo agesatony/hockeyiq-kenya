@@ -7,14 +7,14 @@ NLM-CZ,Thika Rovers,WLWLW
 NLM-CZ,Egerton Uni Sharks,DLLDD
 NLM-CZ,Multimedia University,LLLLL
 NLM-EZ,Ulinzi Patriots,WWWWW
-NLM-EZ,Mombasa Sports Club,WWLWW
-NLM-EZ,Black Tigers,LWWWL
-NLM-EZ,Mombasa West,LWLWW
-NLM-EZ,UoN Cubs,WWWLL
-NLM-EZ,Parklands Sports Club – Legacy,WLDDW
-NLM-EZ,Gorillas,LLDLL
-NLM-EZ,Daystar University Men,WDLWW
-NLM-EZ,TUK Men,LLDLL
+NLM-EZ,Mombasa Sports Club,LWWWL
+NLM-EZ,Black Tigers,WWLWW
+NLM-EZ,Parklands Sports Club – Legacy,DDWWW
+NLM-EZ,Mombasa West,LWWLL
+NLM-EZ,Gorillas,LDLLW
+NLM-EZ,UoN Cubs,WWLLL
+NLM-EZ,Daystar University Men,LWLLW
+NLM-EZ,TUK Men,DLLLL
 NLM-EZ,Snippers Hockey Club (Makueni),LLDLL
 NLM-SZ,Bay Club,DWWWW
 NLM-SZ,Kisii Falcons,WWWLW
@@ -69,6 +69,6 @@ SLW,GHF Rift Pirates Ladies,WWLWW
 SLW,Mombasa Sports Club Ladies,WWLWW
 SLW,Swans Hockey Club,LLWWW
 SLW,Daystar University Ladies,WLWLL
+SLW,Kisii Uni Ladies,LLLWD
 SLW,Black Tigresses,D
-SLW,Gorillas Hockey Club – Ladies,LLLLL
-SLW,Kisii Uni Ladies,LLLLL
+SLW,Gorillas Hockey Club – Ladies,LLLLD

@@ -98,6 +98,8 @@ NLM-EZ,2026-11-15,Black Tigers,Snippers Hockey Club (Makueni),2,1,Home,1,0,0,3,9
 NLM-EZ,2026-11-28,Black Tigers,TUK Men,2,0,Home,1,0,0,3,9.0
 NLM-EZ,2026-11-29,Black Tigers,Daystar University Men,3,1,Away,1,0,0,3,12.0
 NLM-EZ,2026-12-05,Black Tigers,Ulinzi Patriots,1,3,Home,0,0,1,0,9.0
+NLM-EZ,2026-12-12,Black Tigers,Mombasa West,3,2,Home,1,0,0,3,12.0
+NLM-EZ,2026-12-13,Black Tigers,Mombasa Sports Club,2,0,Home,1,0,0,3,12.0
 NLM-EZ,2026-06-13,Daystar University Men,Ulinzi Patriots,1,2,Home,0,0,1,0,
 NLM-EZ,2026-06-14,Daystar University Men,UoN Cubs,0,1,Away,0,0,1,0,
 NLM-EZ,2026-06-27,Daystar University Men,Parklands Sports Club – Legacy,0,1,Home,0,0,1,0,
@@ -112,7 +114,9 @@ NLM-EZ,2026-11-21,Daystar University Men,Mombasa West,1,0,Home,1,0,0,3,7.0
 NLM-EZ,2026-11-28,Daystar University Men,Parklands Sports Club – Legacy,2,2,Away,0,1,0,1,5.0
 NLM-EZ,2026-11-29,Daystar University Men,Black Tigers,1,3,Home,0,0,1,0,4.0
 NLM-EZ,2026-12-05,Daystar University Men,TUK Men,4,0,Away,1,0,0,3,7.0
-NLM-EZ,,Daystar University Men,Snippers Hockey Club (Makueni),1,0,Home,1,0,0,3,10.0
+NLM-EZ,2026-12-12,Daystar University Men,Mombasa Sports Club,1,2,Home,0,0,1,0,7.0
+NLM-EZ,2026-12-13,Daystar University Men,Gorillas,2,5,Away,0,0,1,0,4.0
+NLM-EZ,,Daystar University Men,Snippers Hockey Club (Makueni),1,0,Home,1,0,0,3,6.0
 NLM-EZ,2026-06-06,Gorillas,TUK Men,2,1,Away,1,0,0,3,
 NLM-EZ,2026-06-07,Gorillas,Ulinzi Patriots,0,2,Home,0,0,1,0,
 NLM-EZ,2026-06-20,Gorillas,Snippers Hockey Club (Makueni),1,0,Home,1,0,0,3,
@@ -128,6 +132,7 @@ NLM-EZ,2026-11-21,Gorillas,UoN Cubs,1,2,Home,0,0,1,0,9.0
 NLM-EZ,2026-11-29,Gorillas,Parklands Sports Club – Legacy,3,3,Away,0,1,0,1,7.0
 NLM-EZ,2026-12-05,Gorillas,Mombasa Sports Club,0,2,Away,0,0,1,0,4.0
 NLM-EZ,2026-12-06,Gorillas,Mombasa West,1,3,Away,0,0,1,0,1.0
+NLM-EZ,2026-12-13,Gorillas,Daystar University Men,5,2,Home,1,0,0,3,4.0
 NLM-EZ,2026-06-07,Mombasa Sports Club,Mombasa West,2,1,Away,1,0,0,3,
 NLM-EZ,2026-06-27,Mombasa Sports Club,Gorillas,1,1,Away,0,1,0,1,
 NLM-EZ,2026-06-28,Mombasa Sports Club,Ulinzi Patriots,2,2,Away,0,1,0,1,
@@ -144,6 +149,8 @@ NLM-EZ,2026-11-22,Mombasa Sports Club,Parklands Sports Club – Legacy,2,0,Away,
 NLM-EZ,2026-11-29,Mombasa Sports Club,Ulinzi Patriots,0,2,Home,0,0,1,0,8.0
 NLM-EZ,2026-12-05,Mombasa Sports Club,Gorillas,2,0,Home,1,0,0,3,10.0
 NLM-EZ,2026-12-06,Mombasa Sports Club,UoN Cubs,1,0,Home,1,0,0,3,12.0
+NLM-EZ,2026-12-12,Mombasa Sports Club,Daystar University Men,2,1,Away,1,0,0,3,12.0
+NLM-EZ,2026-12-13,Mombasa Sports Club,Black Tigers,0,2,Away,0,0,1,0,9.0
 NLM-EZ,2026-06-07,Mombasa West,Mombasa Sports Club,1,2,Home,0,0,1,0,
 NLM-EZ,2026-06-27,Mombasa West,Ulinzi Patriots,0,0,Away,0,1,0,1,
 NLM-EZ,2026-06-28,Mombasa West,Gorillas,2,1,Away,1,0,0,3,
@@ -158,6 +165,8 @@ NLM-EZ,2026-11-22,Mombasa West,TUK Men,2,0,Away,1,0,0,3,7.0
 NLM-EZ,2026-11-28,Mombasa West,Ulinzi Patriots,0,2,Home,0,0,1,0,4.0
 NLM-EZ,2026-12-05,Mombasa West,UoN Cubs,2,1,Home,1,0,0,3,7.0
 NLM-EZ,2026-12-06,Mombasa West,Gorillas,3,1,Home,1,0,0,3,9.0
+NLM-EZ,2026-12-12,Mombasa West,Black Tigers,2,3,Away,0,0,1,0,9.0
+NLM-EZ,2026-12-13,Mombasa West,Parklands Sports Club – Legacy,0,3,Away,0,0,1,0,6.0
 NLM-EZ,2026-06-13,Parklands Sports Club – Legacy,UoN Cubs,1,3,Home,0,0,1,0,
 NLM-EZ,2026-06-14,Parklands Sports Club – Legacy,Ulinzi Patriots,2,1,Away,1,0,0,3,
 NLM-EZ,2026-06-21,Parklands Sports Club – Legacy,Gorillas,1,1,Away,0,1,0,1,
@@ -173,6 +182,8 @@ NLM-EZ,2026-11-22,Parklands Sports Club – Legacy,Mombasa Sports Club,0,2,Home,
 NLM-EZ,2026-11-28,Parklands Sports Club – Legacy,Daystar University Men,2,2,Home,0,1,0,1,5.0
 NLM-EZ,2026-11-29,Parklands Sports Club – Legacy,Gorillas,3,3,Home,0,1,0,1,6.0
 NLM-EZ,2026-12-05,Parklands Sports Club – Legacy,Snippers Hockey Club (Makueni),3,1,Away,1,0,0,3,8.0
+NLM-EZ,2026-12-12,Parklands Sports Club – Legacy,TUK Men,5,0,Away,1,0,0,3,8.0
+NLM-EZ,2026-12-13,Parklands Sports Club – Legacy,Mombasa West,3,0,Home,1,0,0,3,11.0
 NLM-EZ,2026-06-13,Snippers Hockey Club (Makueni),Black Tigers,0,1,Home,0,0,1,0,
 NLM-EZ,2026-06-20,Snippers Hockey Club (Makueni),Gorillas,0,1,Away,0,0,1,0,
 NLM-EZ,2026-06-21,Snippers Hockey Club (Makueni),UoN Cubs,0,1,Away,0,0,1,0,
@@ -201,6 +212,8 @@ NLM-EZ,2026-11-28,TUK Men,Black Tigers,0,2,Away,0,0,1,0,1.0
 NLM-EZ,2026-11-29,TUK Men,Snippers Hockey Club (Makueni),1,1,Away,0,1,0,1,1.0
 NLM-EZ,2026-12-05,TUK Men,Daystar University Men,0,4,Home,0,0,1,0,1.0
 NLM-EZ,2026-12-06,TUK Men,Ulinzi Patriots,0,5,Away,0,0,1,0,1.0
+NLM-EZ,2026-12-12,TUK Men,Parklands Sports Club – Legacy,0,5,Home,0,0,1,0,1.0
+NLM-EZ,2026-12-13,TUK Men,Ulinzi Patriots,1,6,Home,0,0,1,0,1.0
 NLM-EZ,2026-06-07,Ulinzi Patriots,Gorillas,2,0,Away,1,0,0,3,
 NLM-EZ,2026-06-13,Ulinzi Patriots,Daystar University Men,2,1,Away,1,0,0,3,
 NLM-EZ,2026-06-14,Ulinzi Patriots,Parklands Sports Club – Legacy,1,2,Home,0,0,1,0,
@@ -217,6 +230,8 @@ NLM-EZ,2026-11-28,Ulinzi Patriots,Mombasa West,2,0,Away,1,0,0,3,13.0
 NLM-EZ,2026-11-29,Ulinzi Patriots,Mombasa Sports Club,2,0,Away,1,0,0,3,15.0
 NLM-EZ,2026-12-05,Ulinzi Patriots,Black Tigers,3,1,Away,1,0,0,3,15.0
 NLM-EZ,2026-12-06,Ulinzi Patriots,TUK Men,5,0,Home,1,0,0,3,15.0
+NLM-EZ,2026-12-12,Ulinzi Patriots,UoN Cubs,4,0,Away,1,0,0,3,15.0
+NLM-EZ,2026-12-13,Ulinzi Patriots,TUK Men,6,1,Away,1,0,0,3,15.0
 NLM-EZ,2026-06-06,UoN Cubs,Black Tigers,0,1,Away,0,0,1,0,
 NLM-EZ,2026-06-13,UoN Cubs,Parklands Sports Club – Legacy,3,1,Away,1,0,0,3,
 NLM-EZ,2026-06-14,UoN Cubs,Daystar University Men,1,0,Home,1,0,0,3,
@@ -233,6 +248,7 @@ NLM-EZ,2026-11-21,UoN Cubs,Gorillas,2,1,Away,1,0,0,3,9.0
 NLM-EZ,2026-11-22,UoN Cubs,Snippers Hockey Club (Makueni),5,1,Away,1,0,0,3,12.0
 NLM-EZ,2026-12-05,UoN Cubs,Mombasa West,1,2,Away,0,0,1,0,12.0
 NLM-EZ,2026-12-06,UoN Cubs,Mombasa Sports Club,0,1,Away,0,0,1,0,9.0
+NLM-EZ,2026-12-12,UoN Cubs,Ulinzi Patriots,0,4,Home,0,0,1,0,6.0
 NLM-SZ,2026-06-06,Bay Club,Kisii Falcons,1,3,Home,0,0,1,0,
 NLM-SZ,2026-06-20,Bay Club,Oyugis Hockey Club,2,0,Away,1,0,0,3,
 NLM-SZ,2026-06-21,Bay Club,Gorillas Hockey CLub – Migori,8,0,Away,1,0,0,3,
@@ -905,6 +921,8 @@ SLW,2026-10-18,Gorillas Hockey Club – Ladies,Twinkle Hockey Club,0,5,Home,0,0,
 SLW,2026-11-15,Gorillas Hockey Club – Ladies,Lakers Hockey Club – B,1,2,Home,0,0,1,0,0.0
 SLW,2026-11-28,Gorillas Hockey Club – Ladies,Mombasa Sports Club Ladies,0,7,Away,0,0,1,0,0.0
 SLW,2026-11-29,Gorillas Hockey Club – Ladies,Swans Hockey Club,0,13,Home,0,0,1,0,0.0
+SLW,2026-12-12,Gorillas Hockey Club – Ladies,Kisii Uni Ladies,0,2,Home,0,0,1,0,0.0
+SLW,2026-12-13,Gorillas Hockey Club – Ladies,Kisii Uni Ladies,0,0,Away,0,1,0,1,1.0
 SLW,2026-10-17,Kisii Uni Ladies,Twinkle Hockey Club,0,8,Home,0,0,1,0,
 SLW,2026-10-25,Kisii Uni Ladies,Lakers Hockey Club – B,0,5,Away,0,0,1,0,
 SLW,2026-11-01,Kisii Uni Ladies,GHF Rift Pirates Ladies,0,3,Home,0,0,1,0,
@@ -913,6 +931,8 @@ SLW,2026-11-21,Kisii Uni Ladies,Daystar University Ladies,0,2,Away,0,0,1,0,0.0
 SLW,2026-11-22,Kisii Uni Ladies,Wazalendo Pearls,0,6,Away,0,0,1,0,0.0
 SLW,2026-11-28,Kisii Uni Ladies,Swans Hockey Club,0,1,Home,0,0,1,0,0.0
 SLW,2026-11-29,Kisii Uni Ladies,Mombasa Sports Club Ladies,0,8,Away,0,0,1,0,0.0
+SLW,2026-12-12,Kisii Uni Ladies,Gorillas Hockey Club – Ladies,2,0,Away,1,0,0,3,3.0
+SLW,2026-12-13,Kisii Uni Ladies,Gorillas Hockey Club – Ladies,0,0,Home,0,1,0,1,4.0
 SLW,2026-06-20,Lakers Hockey Club – B,Twinkle Hockey Club,3,3,Home,0,1,0,1,
 SLW,2026-06-27,Lakers Hockey Club – B,GHF Rift Pirates Ladies,1,2,Away,0,0,1,0,
 SLW,2026-06-28,Lakers Hockey Club – B,Daystar University Ladies,1,0,Away,1,0,0,3,

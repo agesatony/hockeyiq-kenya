@@ -6,15 +6,15 @@ NLM-CZ,Maasai Mara Hockey Team,6,3,3,0,15,3,6,1,1,4,5,19,12,4,4,4,20,22
 NLM-CZ,Thika Rovers,6,2,1,3,10,15,6,2,1,3,9,14,12,4,2,6,19,29
 NLM-CZ,Egerton Uni Sharks,6,0,4,2,2,5,6,2,3,1,7,2,12,2,7,3,9,7
 NLM-CZ,Multimedia University,6,0,1,5,3,19,6,0,1,5,0,15,12,0,2,10,3,34
-NLM-EZ,Ulinzi Patriots,9,6,2,1,25,7,7,6,1,0,16,6,16,12,3,1,41,13
-NLM-EZ,Mombasa Sports Club,7,2,4,1,7,6,9,7,2,0,21,8,16,9,6,1,28,14
-NLM-EZ,Black Tigers,7,5,0,2,12,7,8,3,1,4,13,13,15,8,1,6,25,20
-NLM-EZ,UoN Cubs,8,4,0,4,8,11,8,4,0,4,15,10,16,8,0,8,23,21
-NLM-EZ,Mombasa West,7,3,1,3,11,10,7,4,2,1,11,6,14,7,3,4,22,16
-NLM-EZ,Gorillas,7,2,2,3,7,8,8,4,1,3,12,13,15,6,3,6,19,21
-NLM-EZ,Daystar University Men,7,2,0,5,6,12,8,3,2,3,10,15,15,5,2,8,16,27
-NLM-EZ,Parklands Sports Club – Legacy,7,2,3,2,13,14,8,3,3,2,13,11,15,5,6,4,26,25
-NLM-EZ,TUK Men,6,1,1,4,6,15,5,0,1,4,2,12,11,1,2,8,8,27
+NLM-EZ,Ulinzi Patriots,9,6,2,1,25,7,9,8,1,0,26,7,18,14,3,1,51,14
+NLM-EZ,Black Tigers,9,7,0,2,17,9,8,3,1,4,13,13,17,10,1,6,30,22
+NLM-EZ,Mombasa Sports Club,7,2,4,1,7,6,11,8,2,1,23,11,18,10,6,2,30,17
+NLM-EZ,UoN Cubs,9,4,0,5,8,15,8,4,0,4,15,10,17,8,0,9,23,25
+NLM-EZ,Gorillas,8,3,2,3,12,10,8,4,1,3,12,13,16,7,3,6,24,23
+NLM-EZ,Mombasa West,7,3,1,3,11,10,9,4,2,3,13,12,16,7,3,6,24,22
+NLM-EZ,Parklands Sports Club – Legacy,8,3,3,2,16,14,9,4,3,2,18,11,17,7,6,4,34,25
+NLM-EZ,Daystar University Men,8,2,0,6,7,14,9,3,2,4,12,20,17,5,2,10,19,34
+NLM-EZ,TUK Men,8,1,1,6,7,26,5,0,1,4,2,12,13,1,2,10,9,38
 NLM-EZ,Snippers Hockey Club (Makueni),10,0,1,9,10,25,7,0,1,6,2,11,17,0,2,15,12,36
 NLM-SZ,Bay Club,6,4,1,1,15,5,7,7,0,0,22,2,13,11,1,1,37,7
 NLM-SZ,Kisii Falcons,8,5,1,2,21,7,6,5,1,0,33,4,14,10,2,2,54,11
@@ -69,6 +69,6 @@ SLW,GHF Rift Pirates Ladies,4,3,0,1,5,3,4,2,0,2,7,4,8,5,0,3,12,7
 SLW,Mombasa Sports Club Ladies,5,3,0,2,20,7,5,1,2,2,4,6,10,4,2,4,24,13
 SLW,Swans Hockey Club,5,1,2,2,4,5,5,3,0,2,17,10,10,4,2,4,21,15
 SLW,Daystar University Ladies,7,2,0,5,5,13,5,1,0,4,3,9,12,3,0,9,8,22
+SLW,Kisii Uni Ladies,5,0,1,4,1,17,5,1,0,4,2,21,10,1,1,8,3,38
 SLW,Black Tigresses,1,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
-SLW,Gorillas Hockey Club – Ladies,3,0,0,3,1,20,4,0,0,4,2,13,7,0,0,7,3,33
-SLW,Kisii Uni Ladies,4,0,0,4,1,17,4,0,0,4,0,21,8,0,0,8,1,38
+SLW,Gorillas Hockey Club – Ladies,4,0,0,4,1,22,5,0,1,4,2,13,9,0,1,8,3,35

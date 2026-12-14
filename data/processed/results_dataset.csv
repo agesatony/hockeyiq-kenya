@@ -481,6 +481,16 @@ NLM-EZ,TUK Men,Daystar University Men,Home,0,4,0,0,1,0,0,1
 NLM-EZ,Ulinzi Patriots,TUK Men,Home,5,0,1,0,0,3,1,0
 NLM-CZ,Chuka University,Maasai Mara Hockey Team,Home,5,0,1,0,0,3,1,0
 NLM-CZ,Thika Rovers,Maasai Mara Hockey Team,Home,5,0,1,0,0,3,1,0
+SLW,Gorillas Hockey Club – Ladies,Kisii Uni Ladies,Home,0,2,0,0,1,0,0,1
+SLW,Kisii Uni Ladies,Gorillas Hockey Club – Ladies,Home,0,0,0,1,0,1,1,1
+NLM-EZ,Black Tigers,Mombasa Sports Club,Home,2,0,1,0,0,3,1,0
+NLM-EZ,Black Tigers,Mombasa West,Home,3,2,1,0,0,3,0,0
+NLM-EZ,Daystar University Men,Mombasa Sports Club,Home,1,2,0,0,1,0,0,0
+NLM-EZ,Gorillas,Daystar University Men,Home,5,2,1,0,0,3,0,0
+NLM-EZ,Parklands Sports Club – Legacy,Mombasa West,Home,3,0,1,0,0,3,1,0
+NLM-EZ,TUK Men,Parklands Sports Club – Legacy,Home,0,5,0,0,1,0,0,1
+NLM-EZ,TUK Men,Ulinzi Patriots,Home,1,6,0,0,1,0,0,0
+NLM-EZ,UoN Cubs,Ulinzi Patriots,Home,0,4,0,0,1,0,0,1
 PLW,Blazers Hockey Club,Amira Sailors Hockey Club,Away,3,0,1,0,0,3,1,0
 PLW,JKUAT Ladies,Amira Sailors Hockey Club,Away,0,4,0,0,1,0,0,1
 PLW,Kenyatta University Ladies,Amira Sailors Hockey Club,Away,1,1,0,1,0,1,0,0
@@ -963,3 +973,13 @@ NLM-EZ,Daystar University Men,TUK Men,Away,4,0,1,0,0,3,1,0
 NLM-EZ,TUK Men,Ulinzi Patriots,Away,0,5,0,0,1,0,0,1
 NLM-CZ,Maasai Mara Hockey Team,Chuka University,Away,0,5,0,0,1,0,0,1
 NLM-CZ,Maasai Mara Hockey Team,Thika Rovers,Away,0,5,0,0,1,0,0,1
+SLW,Kisii Uni Ladies,Gorillas Hockey Club – Ladies,Away,2,0,1,0,0,3,1,0
+SLW,Gorillas Hockey Club – Ladies,Kisii Uni Ladies,Away,0,0,0,1,0,1,1,1
+NLM-EZ,Mombasa Sports Club,Black Tigers,Away,0,2,0,0,1,0,0,1
+NLM-EZ,Mombasa West,Black Tigers,Away,2,3,0,0,1,0,0,0
+NLM-EZ,Mombasa Sports Club,Daystar University Men,Away,2,1,1,0,0,3,0,0
+NLM-EZ,Daystar University Men,Gorillas,Away,2,5,0,0,1,0,0,0
+NLM-EZ,Mombasa West,Parklands Sports Club – Legacy,Away,0,3,0,0,1,0,0,1
+NLM-EZ,Parklands Sports Club – Legacy,TUK Men,Away,5,0,1,0,0,3,1,0
+NLM-EZ,Ulinzi Patriots,TUK Men,Away,6,1,1,0,0,3,0,0
+NLM-EZ,Ulinzi Patriots,UoN Cubs,Away,4,0,1,0,0,3,1,0

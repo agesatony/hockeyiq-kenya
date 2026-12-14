@@ -153,6 +153,7 @@ SLW,GHF Rift Pirates Ladies,Mombasa Sports Club Ladies,1,1,0,0
 SLW,GHF Rift Pirates Ladies,Swans Hockey Club,1,0,0,1
 SLW,GHF Rift Pirates Ladies,Twinkle Hockey Club,1,0,0,1
 SLW,GHF Rift Pirates Ladies,Wazalendo Pearls,1,0,0,1
+SLW,Gorillas Hockey Club – Ladies,Kisii Uni Ladies,2,0,1,1
 SLW,Gorillas Hockey Club – Ladies,Lakers Hockey Club – B,2,0,0,2
 SLW,Gorillas Hockey Club – Ladies,Mombasa Sports Club Ladies,1,0,0,1
 SLW,Gorillas Hockey Club – Ladies,Swans Hockey Club,1,0,0,1
@@ -174,15 +175,15 @@ SLW,Swans Hockey Club,Wazalendo Pearls,2,0,1,1
 SLW,Twinkle Hockey Club,Wazalendo Pearls,2,2,0,0
 NLM-EZ,Black Tigers,Daystar University Men,2,2,0,0
 NLM-EZ,Black Tigers,Gorillas,1,0,0,1
-NLM-EZ,Black Tigers,Mombasa Sports Club,1,0,1,0
-NLM-EZ,Black Tigers,Mombasa West,1,0,0,1
+NLM-EZ,Black Tigers,Mombasa Sports Club,2,1,1,0
+NLM-EZ,Black Tigers,Mombasa West,2,1,0,1
 NLM-EZ,Black Tigers,Parklands Sports Club – Legacy,2,1,0,1
 NLM-EZ,Black Tigers,Snippers Hockey Club (Makueni),2,2,0,0
 NLM-EZ,Black Tigers,TUK Men,2,1,0,1
 NLM-EZ,Black Tigers,Ulinzi Patriots,2,0,0,2
 NLM-EZ,Black Tigers,UoN Cubs,2,2,0,0
-NLM-EZ,Daystar University Men,Gorillas,1,0,0,1
-NLM-EZ,Daystar University Men,Mombasa Sports Club,1,0,1,0
+NLM-EZ,Daystar University Men,Gorillas,2,0,0,2
+NLM-EZ,Daystar University Men,Mombasa Sports Club,2,0,1,1
 NLM-EZ,Daystar University Men,Mombasa West,2,2,0,0
 NLM-EZ,Daystar University Men,Parklands Sports Club – Legacy,2,0,1,1
 NLM-EZ,Daystar University Men,Snippers Hockey Club (Makueni),2,2,0,0
@@ -202,20 +203,21 @@ NLM-EZ,Mombasa Sports Club,Snippers Hockey Club (Makueni),2,2,0,0
 NLM-EZ,Mombasa Sports Club,TUK Men,1,1,0,0
 NLM-EZ,Mombasa Sports Club,Ulinzi Patriots,2,0,1,1
 NLM-EZ,Mombasa Sports Club,UoN Cubs,3,3,0,0
-NLM-EZ,Mombasa West,Parklands Sports Club – Legacy,1,0,1,0
+NLM-EZ,Mombasa West,Parklands Sports Club – Legacy,2,0,1,1
 NLM-EZ,Mombasa West,Snippers Hockey Club (Makueni),1,1,0,0
 NLM-EZ,Mombasa West,TUK Men,1,1,0,0
 NLM-EZ,Mombasa West,Ulinzi Patriots,2,0,1,1
 NLM-EZ,Mombasa West,UoN Cubs,2,2,0,0
 NLM-EZ,Parklands Sports Club – Legacy,Snippers Hockey Club (Makueni),2,2,0,0
+NLM-EZ,Parklands Sports Club – Legacy,TUK Men,1,1,0,0
 NLM-EZ,Parklands Sports Club – Legacy,Ulinzi Patriots,2,1,1,0
 NLM-EZ,Parklands Sports Club – Legacy,UoN Cubs,2,0,0,2
 NLM-EZ,Snippers Hockey Club (Makueni),TUK Men,2,0,2,0
 NLM-EZ,Snippers Hockey Club (Makueni),Ulinzi Patriots,2,0,0,2
 NLM-EZ,Snippers Hockey Club (Makueni),UoN Cubs,2,0,0,2
-NLM-EZ,TUK Men,Ulinzi Patriots,1,0,0,1
+NLM-EZ,TUK Men,Ulinzi Patriots,2,0,0,2
 NLM-EZ,TUK Men,UoN Cubs,1,0,0,1
-NLM-EZ,Ulinzi Patriots,UoN Cubs,1,1,0,0
+NLM-EZ,Ulinzi Patriots,UoN Cubs,2,2,0,0
 NLM-CZ,Chuka University,Egerton Uni Sharks,2,0,2,0
 NLM-CZ,Chuka University,GHF Rift Pirates Men,2,0,1,1
 NLM-CZ,Chuka University,JKUAT,2,2,0,0

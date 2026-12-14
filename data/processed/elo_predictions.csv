@@ -115,7 +115,15 @@ NLM-EZ,TUK Men,Daystar University Men,0.547,0.0,0.29920900000000006
 NLM-EZ,Mombasa Sports Club,UoN Cubs,0.63,1.0,0.1369
 NLM-EZ,Mombasa West,Gorillas,0.58,1.0,0.17640000000000003
 NLM-EZ,Ulinzi Patriots,TUK Men,0.782,1.0,0.04752399999999999
-NLM-EZ,Daystar University Men,Snippers Hockey Club (Makueni),0.665,1.0,0.11222499999999998
+NLM-EZ,Black Tigers,Mombasa West,0.537,1.0,0.21436899999999998
+NLM-EZ,Daystar University Men,Mombasa Sports Club,0.392,0.0,0.15366400000000002
+NLM-EZ,TUK Men,Parklands Sports Club – Legacy,0.416,0.0,0.173056
+NLM-EZ,UoN Cubs,Ulinzi Patriots,0.394,0.0,0.155236
+NLM-EZ,Black Tigers,Mombasa Sports Club,0.48,1.0,0.27040000000000003
+NLM-EZ,Gorillas,Daystar University Men,0.597,1.0,0.16240900000000003
+NLM-EZ,Parklands Sports Club – Legacy,Mombasa West,0.545,1.0,0.20702499999999996
+NLM-EZ,TUK Men,Ulinzi Patriots,0.239,0.0,0.057121
+NLM-EZ,Daystar University Men,Snippers Hockey Club (Makueni),0.64,1.0,0.1296
 NLM-SZ,Bay Club,Kisii Falcons,0.55,0.0,0.30250000000000005
 NLM-SZ,Oyugis Hockey Club,Kisii Falcons,0.53,0.0,0.28090000000000004
 NLM-SZ,Kisii Falcons,Gorillas Hockey CLub – Migori,0.612,1.0,0.150544
@@ -481,3 +489,5 @@ SLW,Mombasa Sports Club Ladies,Gorillas Hockey Club – Ladies,0.593,1.0,0.16564
 SLW,GHF Rift Pirates Ladies,Daystar University Ladies,0.657,1.0,0.11764899999999998
 SLW,Gorillas Hockey Club – Ladies,Swans Hockey Club,0.47,0.0,0.22089999999999999
 SLW,Mombasa Sports Club Ladies,Kisii Uni Ladies,0.69,1.0,0.09610000000000003
+SLW,Gorillas Hockey Club – Ladies,Kisii Uni Ladies,0.579,0.0,0.33524099999999996
+SLW,Kisii Uni Ladies,Gorillas Hockey Club – Ladies,0.564,0.5,0.004095999999999993

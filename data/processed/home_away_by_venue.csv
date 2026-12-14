@@ -14,25 +14,25 @@ NLM-CZ,Multimedia University,Home,6,0,1,5,3,19,1
 NLM-CZ,Thika Rovers,Away,6,2,1,3,9,14,7
 NLM-CZ,Thika Rovers,Home,6,2,1,3,10,15,7
 NLM-EZ,Black Tigers,Away,8,3,1,4,13,13,10
-NLM-EZ,Black Tigers,Home,7,5,0,2,12,7,15
-NLM-EZ,Daystar University Men,Away,8,3,2,3,10,15,11
-NLM-EZ,Daystar University Men,Home,7,2,0,5,6,12,6
+NLM-EZ,Black Tigers,Home,9,7,0,2,17,9,21
+NLM-EZ,Daystar University Men,Away,9,3,2,4,12,20,11
+NLM-EZ,Daystar University Men,Home,8,2,0,6,7,14,6
 NLM-EZ,Gorillas,Away,8,4,1,3,12,13,13
-NLM-EZ,Gorillas,Home,7,2,2,3,7,8,8
-NLM-EZ,Mombasa Sports Club,Away,9,7,2,0,21,8,23
+NLM-EZ,Gorillas,Home,8,3,2,3,12,10,11
+NLM-EZ,Mombasa Sports Club,Away,11,8,2,1,23,11,26
 NLM-EZ,Mombasa Sports Club,Home,7,2,4,1,7,6,10
-NLM-EZ,Mombasa West,Away,7,4,2,1,11,6,14
+NLM-EZ,Mombasa West,Away,9,4,2,3,13,12,14
 NLM-EZ,Mombasa West,Home,7,3,1,3,11,10,10
-NLM-EZ,Parklands Sports Club – Legacy,Away,8,3,3,2,13,11,12
-NLM-EZ,Parklands Sports Club – Legacy,Home,7,2,3,2,13,14,9
+NLM-EZ,Parklands Sports Club – Legacy,Away,9,4,3,2,18,11,15
+NLM-EZ,Parklands Sports Club – Legacy,Home,8,3,3,2,16,14,12
 NLM-EZ,Snippers Hockey Club (Makueni),Away,7,0,1,6,2,11,1
 NLM-EZ,Snippers Hockey Club (Makueni),Home,10,0,1,9,10,25,1
 NLM-EZ,TUK Men,Away,5,0,1,4,2,12,1
-NLM-EZ,TUK Men,Home,6,1,1,4,6,15,4
-NLM-EZ,Ulinzi Patriots,Away,7,6,1,0,16,6,19
+NLM-EZ,TUK Men,Home,8,1,1,6,7,26,4
+NLM-EZ,Ulinzi Patriots,Away,9,8,1,0,26,7,25
 NLM-EZ,Ulinzi Patriots,Home,9,6,2,1,25,7,20
 NLM-EZ,UoN Cubs,Away,8,4,0,4,15,10,12
-NLM-EZ,UoN Cubs,Home,8,4,0,4,8,11,12
+NLM-EZ,UoN Cubs,Home,9,4,0,5,8,15,12
 NLM-SZ,Bay Club,Away,7,7,0,0,22,2,21
 NLM-SZ,Bay Club,Home,6,4,1,1,15,5,13
 NLM-SZ,Gorillas Hockey CLub – Migori,Away,6,1,1,4,4,17,4
@@ -130,10 +130,10 @@ SLW,Daystar University Ladies,Away,5,1,0,4,3,9,3
 SLW,Daystar University Ladies,Home,7,2,0,5,5,13,6
 SLW,GHF Rift Pirates Ladies,Away,4,2,0,2,7,4,6
 SLW,GHF Rift Pirates Ladies,Home,4,3,0,1,5,3,9
-SLW,Gorillas Hockey Club – Ladies,Away,4,0,0,4,2,13,0
-SLW,Gorillas Hockey Club – Ladies,Home,3,0,0,3,1,20,0
-SLW,Kisii Uni Ladies,Away,4,0,0,4,0,21,0
-SLW,Kisii Uni Ladies,Home,4,0,0,4,1,17,0
+SLW,Gorillas Hockey Club – Ladies,Away,5,0,1,4,2,13,1
+SLW,Gorillas Hockey Club – Ladies,Home,4,0,0,4,1,22,0
+SLW,Kisii Uni Ladies,Away,5,1,0,4,2,21,3
+SLW,Kisii Uni Ladies,Home,5,0,1,4,1,17,1
 SLW,Lakers Hockey Club – B,Away,5,4,0,1,10,4,12
 SLW,Lakers Hockey Club – B,Home,5,3,2,0,11,3,11
 SLW,Mombasa Sports Club Ladies,Away,5,1,2,2,4,6,5

@@ -6,16 +6,16 @@ NLM-CZ,JKUAT,6,9,7,2,2,2,8,6,12,4,2,3,1,9
 NLM-CZ,Maasai Mara Hockey Team,6,15,3,3,3,0,12,6,5,19,1,1,4,4
 NLM-CZ,Multimedia University,6,3,19,0,1,5,1,6,0,15,0,1,5,1
 NLM-CZ,Thika Rovers,6,10,15,2,1,3,7,6,9,14,2,1,3,7
-NLM-EZ,Black Tigers,7,12,7,5,0,2,15,8,13,13,3,1,4,10
-NLM-EZ,Daystar University Men,7,6,12,2,0,5,6,8,10,15,3,2,3,11
-NLM-EZ,Gorillas,7,7,8,2,2,3,8,8,12,13,4,1,3,13
-NLM-EZ,Mombasa Sports Club,7,7,6,2,4,1,10,9,21,8,7,2,0,23
-NLM-EZ,Mombasa West,7,11,10,3,1,3,10,7,11,6,4,2,1,14
-NLM-EZ,Parklands Sports Club – Legacy,7,13,14,2,3,2,9,8,13,11,3,3,2,12
+NLM-EZ,Black Tigers,9,17,9,7,0,2,21,8,13,13,3,1,4,10
+NLM-EZ,Daystar University Men,8,7,14,2,0,6,6,9,12,20,3,2,4,11
+NLM-EZ,Gorillas,8,12,10,3,2,3,11,8,12,13,4,1,3,13
+NLM-EZ,Mombasa Sports Club,7,7,6,2,4,1,10,11,23,11,8,2,1,26
+NLM-EZ,Mombasa West,7,11,10,3,1,3,10,9,13,12,4,2,3,14
+NLM-EZ,Parklands Sports Club – Legacy,8,16,14,3,3,2,12,9,18,11,4,3,2,15
 NLM-EZ,Snippers Hockey Club (Makueni),10,10,25,0,1,9,1,7,2,11,0,1,6,1
-NLM-EZ,TUK Men,6,6,15,1,1,4,4,5,2,12,0,1,4,1
-NLM-EZ,Ulinzi Patriots,9,25,7,6,2,1,20,7,16,6,6,1,0,19
-NLM-EZ,UoN Cubs,8,8,11,4,0,4,12,8,15,10,4,0,4,12
+NLM-EZ,TUK Men,8,7,26,1,1,6,4,5,2,12,0,1,4,1
+NLM-EZ,Ulinzi Patriots,9,25,7,6,2,1,20,9,26,7,8,1,0,25
+NLM-EZ,UoN Cubs,9,8,15,4,0,5,12,8,15,10,4,0,4,12
 NLM-SZ,Bay Club,6,15,5,4,1,1,13,7,22,2,7,0,0,21
 NLM-SZ,Gorillas Hockey CLub – Migori,6,5,36,0,0,6,0,6,4,17,1,1,4,4
 NLM-SZ,Kabianga University,6,12,7,2,2,2,8,7,7,10,1,4,2,7
@@ -64,8 +64,8 @@ SLM,UON Men,4,6,8,2,0,2,6,4,5,4,2,1,1,7
 SLM,Wazalendo Masters,6,7,10,2,1,3,7,7,11,15,1,2,4,5
 SLW,Daystar University Ladies,7,5,13,2,0,5,6,5,3,9,1,0,4,3
 SLW,GHF Rift Pirates Ladies,4,5,3,3,0,1,9,4,7,4,2,0,2,6
-SLW,Gorillas Hockey Club – Ladies,3,1,20,0,0,3,0,4,2,13,0,0,4,0
-SLW,Kisii Uni Ladies,4,1,17,0,0,4,0,4,0,21,0,0,4,0
+SLW,Gorillas Hockey Club – Ladies,4,1,22,0,0,4,0,5,2,13,0,1,4,1
+SLW,Kisii Uni Ladies,5,1,17,0,1,4,1,5,2,21,1,0,4,3
 SLW,Lakers Hockey Club – B,5,11,3,3,2,0,11,5,10,4,4,0,1,12
 SLW,Mombasa Sports Club Ladies,5,20,7,3,0,2,9,5,4,6,1,2,2,5
 SLW,Swans Hockey Club,5,4,5,1,2,2,5,5,17,10,3,0,2,9

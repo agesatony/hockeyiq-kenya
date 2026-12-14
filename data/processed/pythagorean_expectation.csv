@@ -1,52 +1,52 @@
 Competition,Team,Played,GF,GA,Points,ExpectedPoints,LuckIndex,LuckLabel
 NLM-CZ,GHF Rift Pirates Men,12,27,15,28,23.1,4.9,Overperforming
 PLM,USIU – A,17,26,37,24,21.0,3.0,Overperforming
-NLM-EZ,Ulinzi Patriots,16,41,13,39,36.3,2.7,As Expected
+NLM-EZ,Ulinzi Patriots,18,51,14,45,42.3,2.7,As Expected
 NLM-SZ,Oyugis Hockey Club,12,12,36,11,9.0,2.0,As Expected
 SLM,GHF Blue Pirates,9,14,7,20,18.0,2.0,As Expected
 SLM,Parkroad Tigers,11,13,26,13,11.1,1.9,As Expected
-PLM,Western Jaguars,18,43,21,38,36.3,1.7,As Expected
+SLW,Kisii Uni Ladies,10,3,38,4,2.1,1.9,As Expected
 PLW,Kenyatta University Ladies,18,17,33,20,18.3,1.7,As Expected
+PLM,Western Jaguars,18,43,21,38,36.3,1.7,As Expected
 SLM,UON Men,8,11,12,13,11.4,1.6,As Expected
+NLM-EZ,Black Tigers,17,30,22,31,29.4,1.6,As Expected
+NLM-EZ,Mombasa Sports Club,18,30,17,36,34.5,1.5,As Expected
 PLM,Parklands Sports Club,18,27,32,26,24.6,1.4,As Expected
 NLM-WZ,Kitale Hockey Club,12,23,5,31,29.7,1.3,As Expected
 NLM-SZ,Bay Club,13,37,7,34,32.7,1.3,As Expected
-NLM-EZ,Mombasa Sports Club,16,28,14,33,32.1,0.9,As Expected
 NLM-WZ,Western Jaguars Dev,12,14,15,18,17.4,0.6,As Expected
-SLM,Mvita XI,10,18,15,17,16.5,0.5,As Expected
 SLW,Lakers Hockey Club – B,10,21,7,23,22.5,0.5,As Expected
+SLM,Mvita XI,10,18,15,17,16.5,0.5,As Expected
 PLM,Butali Warriors,18,42,20,37,36.6,0.4,As Expected
 PLM,Sikh Union Nairobi,18,43,24,35,34.8,0.2,As Expected
-NLM-EZ,Daystar University Men,15,16,27,17,16.8,0.2,As Expected
-NLM-EZ,Black Tigers,15,25,20,25,24.9,0.1,As Expected
 SLW,Twinkle Hockey Club,11,36,5,29,29.1,-0.1,As Expected
 SLM,KCA University,11,31,15,22,22.2,-0.2,As Expected
-NLM-EZ,Gorillas,15,19,21,21,21.3,-0.3,As Expected
-NLM-EZ,Mombasa West,14,22,16,24,24.3,-0.3,As Expected
 NLM-WZ,Nandi Hawks,12,6,29,6,6.3,-0.3,As Expected
 SLW,GHF Rift Pirates Ladies,8,12,7,15,15.3,-0.3,As Expected
+NLM-EZ,UoN Cubs,17,23,25,24,24.3,-0.3,As Expected
 NLM-CZ,Thika Rovers,12,19,29,14,14.4,-0.4,As Expected
 SLW,Black Tigresses,1,0,0,1,1.5,-0.5,As Expected
 SLM,Strathmore University,11,26,12,22,22.5,-0.5,As Expected
+NLM-EZ,Gorillas,16,24,23,24,24.6,-0.6,As Expected
 SLW,Daystar University Ladies,12,8,22,9,9.6,-0.6,As Expected
-SLW,Kisii Uni Ladies,8,1,38,0,0.6,-0.6,As Expected
 PLW,JKUAT Ladies,17,7,56,5,5.7,-0.7,As Expected
 SLW,Wazalendo Pearls,9,22,8,19,19.8,-0.8,As Expected
+NLM-EZ,Mombasa West,16,24,22,24,24.9,-0.9,As Expected
 NLM-CZ,Multimedia University,12,3,34,2,3.0,-1.0,As Expected
+SLW,Gorillas Hockey Club – Ladies,9,3,35,1,2.1,-1.1,As Expected
 NLM-SZ,Gorillas Hockey CLub – Migori,12,9,53,4,5.1,-1.1,As Expected
 NLM-CZ,Maasai Mara Hockey Team,12,20,22,16,17.1,-1.1,As Expected
-PLM,Daikyo Heroes,18,28,32,24,25.2,-1.2,As Expected
 PLW,Sliders Hockey Club,18,12,37,12,13.2,-1.2,As Expected
-NLM-EZ,UoN Cubs,16,23,21,24,25.2,-1.2,As Expected
+PLM,Daikyo Heroes,18,28,32,24,25.2,-1.2,As Expected
+NLM-EZ,Daystar University Men,17,19,34,17,18.3,-1.3,As Expected
 SLM,Impala,12,23,24,16,17.7,-1.7,As Expected
 PLW,USIU – A Ladies,18,27,19,30,31.8,-1.8,As Expected
-NLM-EZ,Parklands Sports Club – Legacy,15,26,25,21,22.8,-1.8,As Expected
-SLW,Gorillas Hockey Club – Ladies,7,3,33,0,1.8,-1.8,As Expected
-PLW,Blazers Hockey Club,18,51,5,47,49.2,-2.2,As Expected
 PLM,Kenya Police,18,25,36,20,22.2,-2.2,As Expected
+PLW,Blazers Hockey Club,18,51,5,47,49.2,-2.2,As Expected
 PLW,Amira Sailors Hockey Club,18,18,14,28,30.3,-2.3,As Expected
 NLM-WZ,Fire Flickers,12,17,13,18,20.4,-2.4,As Expected
-NLM-EZ,TUK Men,11,8,27,5,7.5,-2.5,As Expected
+NLM-EZ,Parklands Sports Club – Legacy,17,34,25,27,29.4,-2.4,As Expected
+NLM-EZ,TUK Men,13,9,38,5,7.5,-2.5,As Expected
 NLM-SZ,Rongo University,12,10,32,6,8.7,-2.7,As Expected
 SLM,Parkroad Badgers,13,26,25,17,19.8,-2.8,As Expected
 NLM-SZ,Kisii Falcons,14,54,11,32,34.8,-2.8,As Expected
